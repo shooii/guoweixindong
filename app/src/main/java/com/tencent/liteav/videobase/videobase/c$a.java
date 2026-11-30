@@ -1,0 +1,26 @@
+package com.tencent.liteav.videobase.videobase;
+
+import com.umeng.commonsdk.statistics.UMErrorCode;
+import defpackage.zz2;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes3.dex */
+public enum c$a {
+    ERR_CODE_NONE(0),
+    ERR_VIDEO_CAPTURE_EGL_CORE_CREATE_FAILED(100),
+    ERR_VIDEO_CAPTURE_OPENGL_ERROR(101),
+    ERR_VIDEO_CAPTURE_CAMERA_INVALID_DEVICE(110),
+    ERR_VIDEO_CAPTURE_CAMERA_NOT_AUTHORIZED(UMErrorCode.E_UM_BE_CREATE_FAILED),
+    ERR_VIDEO_CAPTURE_SCREEN_CAPTURE_START_FAILED(UMErrorCode.E_UM_BE_NOT_MAINPROCESS),
+    ERR_VIDEO_CAPTURE_SCREEN_UNAUTHORIZED(UMErrorCode.E_UM_BE_EMPTY_URL_PATH),
+    ERR_VIDEO_CAPTURE_SCREEN_UNSUPPORTED(UMErrorCode.E_UM_BE_ERROR_WORK_MODE),
+    ERR_VIDEO_ENCODE_FATALERROR(200),
+    ERR_VIDEO_ENCODE_FAIL(201),
+    ERR_VIDEO_NO_AVAILABLE_HEVC_DECODERS(zz2.LOW_LIGHT_AUTO_EXPOSURE_COMPUTATION_FAILURE);
+
+    private final int mValue;
+
+    c$a(int i) {
+        this.mValue = i;
+    }
+}

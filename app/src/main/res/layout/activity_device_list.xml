@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/primary_background" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/device_list_back" android:layout_width="55.0dip" android:layout_height="40.0dip" android:src="@mipmap/back" android:layout_centerVertical="true" android:paddingHorizontal="20.0dip" android:paddingVertical="12.5dip" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/device_list_title" android:layout_centerInParent="true" android:fontFamily="sans-serif" android:textFontWeight="500" />
+        <ImageView android:id="@id/device_list_top_add" android:visibility="invisible" android:layout_width="60.0dip" android:layout_height="40.0dip" android:src="@mipmap/add_device_icon" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:paddingHorizontal="20.0dip" android:paddingVertical="10.0dip" />
+    </RelativeLayout>
+    <ListView android:id="@id/lv_devices" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="10.0dip" android:divider="@android:color/transparent" android:dividerHeight="10.0dip" android:layout_weight="1.0" android:layout_marginHorizontal="20.0dip" />
+</LinearLayout>

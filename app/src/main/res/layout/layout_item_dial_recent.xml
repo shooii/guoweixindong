@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/item_dial_recent_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:paddingVertical="5.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@mipmap/icon_ring" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/text_color_hint" android:id="@id/tv_item_phone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:fontFamily="sans-serif" android:layout_marginHorizontal="10.0dip" android:paddingVertical="8.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/text_color_hint" android:id="@id/tv_item_record_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif" android:paddingVertical="8.0dip" />
+</LinearLayout>

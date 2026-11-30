@@ -1,0 +1,21 @@
+package com.umeng.analytics.pro;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes3.dex */
+public class cn$2 implements cj$a {
+    final /* synthetic */ cn a;
+
+    public cn$2(cn cnVar) {
+        this.a = cnVar;
+    }
+
+    @Override // com.umeng.analytics.pro.cj$a
+    public void a() {
+        this.a.b();
+    }
+
+    @Override // com.umeng.analytics.pro.cj$a
+    public void b() {
+        this.a.c();
+    }
+}

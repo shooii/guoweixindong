@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="app_languages">
+        <item>{\"name\": \"简体中文\", \"localeName\": \"Basitleştirilmiş Çince\", \"code\": \"zh-CN\", \"contentCode\": \"zh_CN\"}</item>
+        <item>{\"name\": \"繁體中文\", \"localeName\": \"Geleneksel Çince\", \"code\": \"zh-TW\", \"contentCode\": \"zh_TW\"}</item>
+        <item>{\"name\": \"English\", \"localeName\": \"İngilizce\", \"code\": \"en\", \"contentCode\": \"en_US\"}</item>
+        <item>{\"name\": \"Français\", \"localeName\": \"Fransızca\", \"code\": \"fr\", \"contentCode\": \"fr_FR\"}</item>
+        <item>{\"name\": \"Español\", \"localeName\": \"İspanyolca\", \"code\": \"es\", \"contentCode\": \"es_ES\"}</item>
+        <item>{\"name\": \"Português\", \"localeName\": \"Portekizce\", \"code\": \"pt\", \"contentCode\": \"pt_PT\"}</item>
+        <item>{\"name\": \"Deutsch\", \"localeName\": \"Almanca\", \"code\": \"de\", \"contentCode\": \"de_DE\"}</item>
+        <item>{\"name\": \"Italiano\", \"localeName\": \"İtalyanca\", \"code\": \"it\", \"contentCode\": \"it_IT\"}</item>
+        <item>{\"name\": \"Русский\", \"localeName\": \"Rusça\", \"code\": \"ru\", \"contentCode\": \"ru_RU\"}</item>
+        <item>{\"name\": \"العربية\", \"localeName\": \"Arapça\", \"code\": \"ar\", \"contentCode\": \"ar_SA\"}</item>
+        <item>{\"name\": \"日本語\", \"localeName\": \"Japonca\", \"code\": \"ja\", \"contentCode\": \"ja_JP\"}</item>
+        <item>{\"name\": \"한국어\", \"localeName\": \"Korece\", \"code\": \"ko\", \"contentCode\": \"ko_KR\"}</item>
+        <item>{\"name\": \"Bahasa Indonesia\", \"localeName\": \"Endonezyaca\", \"code\": \"id\", \"contentCode\": \"id_ID\"}</item>
+        <item>{\"name\": \"Tiếng Việt\", \"localeName\": \"Vietnamca\", \"code\": \"vi\", \"contentCode\": \"vi_VN\"}</item>
+        <item>{\"name\": \"ไทย\", \"localeName\": \"Tayca\", \"code\": \"th\", \"contentCode\": \"th_TH\"}</item>
+        <item>{\"name\": \"Bahasa Melayu\", \"localeName\": \"Malayca\", \"code\": \"ms\", \"contentCode\": \"ms_MY\"}</item>
+        <item>{\"name\": \"Türkçe\", \"localeName\": \"Türkçe\", \"code\": \"tr\", \"contentCode\": \"tr_TR\"}</item>
+        <item>{\"name\": \"עברית\", \"localeName\": \"İbranice\", \"code\": \"he\", \"contentCode\": \"he_IL\"}</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Normal</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="hot_translate_languages">
+        <item>{\"localeName\": \"İngilizce(Amerika Birleşik Devletleri)\", \"name\": \"English(United States)\", \"speechCode\": \"en-US\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İspanyolca(İspanya)\", \"name\": \"Español(España)\", \"speechCode\": \"es-ES\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"Fransızca(Fransa)\", \"name\": \"Français(France)\", \"speechCode\": \"fr-FR\", \"translateCode\": \"fr\"}</item>
+        <item>{\"localeName\": \"Almanca(Almanya)\", \"name\": \"Deutsch(Deutschland)\", \"speechCode\": \"de-DE\", \"translateCode\": \"de\"}</item>
+        <item>{\"localeName\": \"Portekizce(Portekiz)\", \"name\": \"Português(Portugal)\", \"speechCode\": \"pt-PT\", \"translateCode\": \"pt-pt\"}</item>
+        <item>{\"localeName\": \"İtalyanca(İtalya)\", \"name\": \"Italiano(Italia)\", \"speechCode\": \"it-IT\", \"translateCode\": \"it\"}</item>
+        <item>{\"localeName\": \"Rusça(Rusya)\", \"name\": \"Русский(Россия)\", \"speechCode\": \"ru-RU\", \"translateCode\": \"ru\"}</item>
+        <item>{\"localeName\": \"Çince(Mandarin, Basitleştirilmiş)\", \"name\": \"中文(普通话，简体)\", \"speechCode\": \"zh-CN\", \"translateCode\": \"zh-Hans\"}</item>
+        <item>{\"localeName\": \"Çince(Kanton, Geleneksel)\", \"name\": \"中文(粵語，繁體)\", \"speechCode\": \"zh-HK\", \"translateCode\": \"zh-Hant\"}</item>
+    </string-array>
+    <string-array name="photo_translation_languages">
+        <item>{\"localeName\": \"Otomatik\", \"name\": \"Otomatik\", \"speechCode\": \"auto\", \"translateCode\": \"auto\"}</item>
+        <item>{\"localeName\": \"Arapça\", \"name\": \"العربية\", \"speechCode\": \"ar\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Almanca\", \"name\": \"Deutsch\", \"speechCode\": \"de\", \"translateCode\": \"de\"}</item>
+        <item>{\"localeName\": \"İngilizce\", \"name\": \"English\", \"speechCode\": \"en\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İspanyolca\", \"name\": \"Español\", \"speechCode\": \"es\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"Fransızca\", \"name\": \"Français\", \"speechCode\": \"fr\", \"translateCode\": \"fr\"}</item>
+        <item>{\"localeName\": \"Hintçe\", \"name\": \"हिन्दी\", \"speechCode\": \"hi\", \"translateCode\": \"hi\"}</item>
+        <item>{\"localeName\": \"Endonezce\", \"name\": \"Bahasa Indonesia\", \"speechCode\": \"id\", \"translateCode\": \"id\"}</item>
+        <item>{\"localeName\": \"İtalyanca\", \"name\": \"Italiano\", \"speechCode\": \"it\", \"translateCode\": \"it\"}</item>
+        <item>{\"localeName\": \"Japonca\", \"name\": \"日本語\", \"speechCode\": \"ja\", \"translateCode\": \"ja\"}</item>
+        <item>{\"localeName\": \"Korece\", \"name\": \"한국어\", \"speechCode\": \"ko\", \"translateCode\": \"ko\"}</item>
+        <item>{\"localeName\": \"Flemenkçe\", \"name\": \"Nederlands\", \"speechCode\": \"nl\", \"translateCode\": \"nl\"}</item>
+        <item>{\"localeName\": \"Portekizce\", \"name\": \"Português\", \"speechCode\": \"pt\", \"translateCode\": \"pt\"}</item>
+        <item>{\"localeName\": \"Rusça\", \"name\": \"Русский\", \"speechCode\": \"ru\", \"translateCode\": \"ru\"}</item>
+        <item>{\"localeName\": \"Tayca\", \"name\": \"ไทย\", \"speechCode\": \"th\", \"translateCode\": \"th\"}</item>
+        <item>{\"localeName\": \"Vietnamca\", \"name\": \"Tiếng Việt\", \"speechCode\": \"vi\", \"translateCode\": \"vi\"}</item>
+        <item>{\"localeName\": \"Çince\", \"name\": \"中文\", \"speechCode\": \"zh-CHS\", \"translateCode\": \"zh-CHS\"}</item>
+        <item>{\"localeName\": \"Geleneksel Çince\", \"name\": \"中文繁體\", \"speechCode\": \"zh-CHT\", \"translateCode\": \"zh-CHT\"}</item>
+        <item>{\"localeName\": \"Afrikaanca\", \"name\": \"Afrikaans\", \"speechCode\": \"af\", \"translateCode\": \"af\"}</item>
+        <item>{\"localeName\": \"Azerice\", \"name\": \"Azərbaycan\", \"speechCode\": \"az\", \"translateCode\": \"az\"}</item>
+        <item>{\"localeName\": \"Belarusça\", \"name\": \"Беларуская\", \"speechCode\": \"be\", \"translateCode\": \"be\"}</item>
+        <item>{\"localeName\": \"Bulgarca\", \"name\": \"Български\", \"speechCode\": \"bg\", \"translateCode\": \"bg\"}</item>
+        <item>{\"localeName\": \"Bengalce\", \"name\": \"বাংলা\", \"speechCode\": \"bn\", \"translateCode\": \"bn\"}</item>
+        <item>{\"localeName\": \"Boşnakça\", \"name\": \"Bosanski\", \"speechCode\": \"bs\", \"translateCode\": \"bs\"}</item>
+        <item>{\"localeName\": \"Katalanca\", \"name\": \"Català\", \"speechCode\": \"ca\", \"translateCode\": \"ca\"}</item>
+        <item>{\"localeName\": \"Sevuhca\", \"name\": \"Cebuano\", \"speechCode\": \"ceb\", \"translateCode\": \"ceb\"}</item>
+        <item>{\"localeName\": \"Korsikaca\", \"name\": \"Corsu\", \"speechCode\": \"co\", \"translateCode\": \"co\"}</item>
+        <item>{\"localeName\": \"Çekçe\", \"name\": \"Čeština\", \"speechCode\": \"cs\", \"translateCode\": \"cs\"}</item>
+        <item>{\"localeName\": \"Galce\", \"name\": \"Cymraeg\", \"speechCode\": \"cy\", \"translateCode\": \"cy\"}</item>
+        <item>{\"localeName\": \"Danca\", \"name\": \"Dansk\", \"speechCode\": \"da\", \"translateCode\": \"da\"}</item>
+        <item>{\"localeName\": \"Yunanca\", \"name\": \"Ελληνικά\", \"speechCode\": \"el\", \"translateCode\": \"el\"}</item>
+        <item>{\"localeName\": \"Esperanto\", \"name\": \"Esperanto\", \"speechCode\": \"eo\", \"translateCode\": \"eo\"}</item>
+        <item>{\"localeName\": \"Estonca\", \"name\": \"Eesti\", \"speechCode\": \"et\", \"translateCode\": \"et\"}</item>
+        <item>{\"localeName\": \"Baskça\", \"name\": \"Euskara\", \"speechCode\": \"eu\", \"translateCode\": \"eu\"}</item>
+        <item>{\"localeName\": \"Farsça\", \"name\": \"فارسی\", \"speechCode\": \"fa\", \"translateCode\": \"fa\"}</item>
+        <item>{\"localeName\": \"Fince\", \"name\": \"Suomi\", \"speechCode\": \"fi\", \"translateCode\": \"fi\"}</item>
+        <item>{\"localeName\": \"Frizce\", \"name\": \"Frysk\", \"speechCode\": \"fy\", \"translateCode\": \"fy\"}</item>
+        <item>{\"localeName\": \"İrlandaca\", \"name\": \"Gaeilge\", \"speechCode\": \"ga\", \"translateCode\": \"ga\"}</item>
+        <item>{\"localeName\": \"İskoç Gaelcesi\", \"name\": \"Gàidhlig\", \"speechCode\": \"gd\", \"translateCode\": \"gd\"}</item>
+        <item>{\"localeName\": \"Galiçyaca\", \"name\": \"Galego\", \"speechCode\": \"gl\", \"translateCode\": \"gl\"}</item>
+        <item>{\"localeName\": \"Gucaratça\", \"name\": \"ગુજરાતી\", \"speechCode\": \"gu\", \"translateCode\": \"gu\"}</item>
+        <item>{\"localeName\": \"Hausa\", \"name\": \"Hausa\", \"speechCode\": \"ha\", \"translateCode\": \"ha\"}</item>
+        <item>{\"localeName\": \"Hawaii Dili\", \"name\": \"ʻŌlelo Hawaiʻi\", \"speechCode\": \"haw\", \"translateCode\": \"haw\"}</item>
+        <item>{\"localeName\": \"İbranice\", \"name\": \"עברית\", \"speechCode\": \"he\", \"translateCode\": \"he\"}</item>
+        <item>{\"localeName\": \"Hırvatça\", \"name\": \"Hrvatski\", \"speechCode\": \"hr\", \"translateCode\": \"hr\"}</item>
+        <item>{\"localeName\": \"Haiti Kreolü\", \"name\": \"Kreyòl Ayisyen\", \"speechCode\": \"ht\", \"translateCode\": \"ht\"}</item>
+        <item>{\"localeName\": \"Macarca\", \"name\": \"Magyar\", \"speechCode\": \"hu\", \"translateCode\": \"hu\"}</item>
+        <item>{\"localeName\": \"Ermenice\", \"name\": \"Հայերեն\", \"speechCode\": \"hy\", \"translateCode\": \"hy\"}</item>
+        <item>{\"localeName\": \"İbo\", \"name\": \"Igbo\", \"speechCode\": \"ig\", \"translateCode\": \"ig\"}</item>
+        <item>{\"localeName\": \"İzlandaca\", \"name\": \"Íslenska\", \"speechCode\": \"is\", \"translateCode\": \"is\"}</item>
+        <item>{\"localeName\": \"Cava Dili\", \"name\": \"Basa Jawa\", \"speechCode\": \"jw\", \"translateCode\": \"jw\"}</item>
+        <item>{\"localeName\": \"Gürcüce\", \"name\": \"ქართული\", \"speechCode\": \"ka\", \"translateCode\": \"ka\"}</item>
+        <item>{\"localeName\": \"Kazakça\", \"name\": \"Қазақ\", \"speechCode\": \"kk\", \"translateCode\": \"kk\"}</item>
+        <item>{\"localeName\": \"Kmerce\", \"name\": \"ភាសាខ្មែរ\", \"speechCode\": \"km\", \"translateCode\": \"km\"}</item>
+        <item>{\"localeName\": \"Kannada\", \"name\": \"ಕನ್ನಡ\", \"speechCode\": \"kn\", \"translateCode\": \"kn\"}</item>
+        <item>{\"localeName\": \"Kürtçe\", \"name\": \"Kurdî\", \"speechCode\": \"ku\", \"translateCode\": \"ku\"}</item>
+        <item>{\"localeName\": \"Kırgızca\", \"name\": \"Кыргыз\", \"speechCode\": \"ky\", \"translateCode\": \"ky\"}</item>
+        <item>{\"localeName\": \"Latince\", \"name\": \"Latina\", \"speechCode\": \"la\", \"translateCode\": \"la\"}</item>
+        <item>{\"localeName\": \"Lüksemburgca\", \"name\": \"Lëtzebuergesch\", \"speechCode\": \"lb\", \"translateCode\": \"lb\"}</item>
+        <item>{\"localeName\": \"Laoca\", \"name\": \"ລາວ\", \"speechCode\": \"lo\", \"translateCode\": \"lo\"}</item>
+        <item>{\"localeName\": \"Litvanca\", \"name\": \"Lietuvių\", \"speechCode\": \"lt\", \"translateCode\": \"lt\"}</item>
+        <item>{\"localeName\": \"Letonca\", \"name\": \"Latviešu\", \"speechCode\": \"lv\", \"translateCode\": \"lv\"}</item>
+        <item>{\"localeName\": \"Malgaşça\", \"name\": \"Malagasy\", \"speechCode\": \"mg\", \"translateCode\": \"mg\"}</item>
+        <item>{\"localeName\": \"Maori\", \"name\": \"Māori\", \"speechCode\": \"mi\", \"translateCode\": \"mi\"}</item>
+        <item>{\"localeName\": \"Makedonca\", \"name\": \"Македонски\", \"speechCode\": \"mk\", \"translateCode\": \"mk\"}</item>
+        <item>{\"localeName\": \"Malayalam\", \"name\": \"മലയാളം\", \"speechCode\": \"ml\", \"translateCode\": \"ml\"}</item>
+        <item>{\"localeName\": \"Moğolca\", \"name\": \"Монгол\", \"speechCode\": \"mn\", \"translateCode\": \"mn\"}</item>
+        <item>{\"localeName\": \"Marathi\", \"name\": \"मराठी\", \"speechCode\": \"mr\", \"translateCode\": \"mr\"}</item>
+        <item>{\"localeName\": \"Malayca\", \"name\": \"Bahasa Melayu\", \"speechCode\": \"ms\", \"translateCode\": \"ms\"}</item>
+        <item>{\"localeName\": \"Maltaca\", \"name\": \"Malti\", \"speechCode\": \"mt\", \"translateCode\": \"mt\"}</item>
+        <item>{\"localeName\": \"Burma Dili\", \"name\": \"မြန်မာစာ\", \"speechCode\": \"my\", \"translateCode\": \"my\"}</item>
+        <item>{\"localeName\": \"Nepalce\", \"name\": \"नेपाली\", \"speechCode\": \"ne\", \"translateCode\": \"ne\"}</item>
+        <item>{\"localeName\": \"Norveççe\", \"name\": \"Norsk\", \"speechCode\": \"no\", \"translateCode\": \"no\"}</item>
+        <item>{\"localeName\": \"Çiceva\", \"name\": \"Chichewa\", \"speechCode\": \"ny\", \"translateCode\": \"ny\"}</item>
+        <item>{\"localeName\": \"Pencapça\", \"name\": \"ਪੰਜਾਬੀ\", \"speechCode\": \"pa\", \"translateCode\": \"pa\"}</item>
+        <item>{\"localeName\": \"Lehçe\", \"name\": \"Polski\", \"speechCode\": \"pl\", \"translateCode\": \"pl\"}</item>
+        <item>{\"localeName\": \"Peştuca\", \"name\": \"پښتو\", \"speechCode\": \"ps\", \"translateCode\": \"ps\"}</item>
+        <item>{\"localeName\": \"Romence\", \"name\": \"Română\", \"speechCode\": \"ro\", \"translateCode\": \"ro\"}</item>
+        <item>{\"localeName\": \"Sindhi\", \"name\": \"سنڌي\", \"speechCode\": \"sd\", \"translateCode\": \"sd\"}</item>
+        <item>{\"localeName\": \"Sinhala\", \"name\": \"සිංහල\", \"speechCode\": \"si\", \"translateCode\": \"si\"}</item>
+        <item>{\"localeName\": \"Slovakça\", \"name\": \"Slovenčina\", \"speechCode\": \"sk\", \"translateCode\": \"sk\"}</item>
+        <item>{\"localeName\": \"Slovence\", \"name\": \"Slovenščina\", \"speechCode\": \"sl\", \"translateCode\": \"sl\"}</item>
+        <item>{\"localeName\": \"Samoaca\", \"name\": \"Gagana Samoa\", \"speechCode\": \"sm\", \"translateCode\": \"sm\"}</item>
+        <item>{\"localeName\": \"Şona\", \"name\": \"Shona\", \"speechCode\": \"sn\", \"translateCode\": \"sn\"}</item>
+        <item>{\"localeName\": \"Somalice\", \"name\": \"Soomaali\", \"speechCode\": \"so\", \"translateCode\": \"so\"}</item>
+        <item>{\"localeName\": \"Arnavutça\", \"name\": \"Shqip\", \"speechCode\": \"sq\", \"translateCode\": \"sq\"}</item>
+        <item>{\"localeName\": \"Sırpça (Kiril)\", \"name\": \"Српски\", \"speechCode\": \"sr-Cyrl\", \"translateCode\": \"sr-Cyrl\"}</item>
+        <item>{\"localeName\": \"Sırpça (Latin)\", \"name\": \"Srpski\", \"speechCode\": \"sr-Latn\", \"translateCode\": \"sr-Latn\"}</item>
+        <item>{\"localeName\": \"Sotho\", \"name\": \"Sesotho\", \"speechCode\": \"st\", \"translateCode\": \"st\"}</item>
+        <item>{\"localeName\": \"Sundaca\", \"name\": \"Basa Sunda\", \"speechCode\": \"su\", \"translateCode\": \"su\"}</item>
+        <item>{\"localeName\": \"İsveççe\", \"name\": \"Svenska\", \"speechCode\": \"sv\", \"translateCode\": \"sv\"}</item>
+        <item>{\"localeName\": \"Svahili\", \"name\": \"Kiswahili\", \"speechCode\": \"sw\", \"translateCode\": \"sw\"}</item>
+        <item>{\"localeName\": \"Tamilce\", \"name\": \"தமிழ்\", \"speechCode\": \"ta\", \"translateCode\": \"ta\"}</item>
+        <item>{\"localeName\": \"Telugu\", \"name\": \"తెలుగు\", \"speechCode\": \"te\", \"translateCode\": \"te\"}</item>
+        <item>{\"localeName\": \"Tacikçe\", \"name\": \"Тоҷикӣ\", \"speechCode\": \"tg\", \"translateCode\": \"tg\"}</item>
+        <item>{\"localeName\": \"Filipince\", \"name\": \"Filipino\", \"speechCode\": \"tl\", \"translateCode\": \"tl\"}</item>
+        <item>{\"localeName\": \"Türkçe\", \"name\": \"Türkçe\", \"speechCode\": \"tr\", \"translateCode\": \"tr\"}</item>
+        <item>{\"localeName\": \"Ukraynaca\", \"name\": \"Українська\", \"speechCode\": \"uk\", \"translateCode\": \"uk\"}</item>
+        <item>{\"localeName\": \"Urduca\", \"name\": \"اردو\", \"speechCode\": \"ur\", \"translateCode\": \"ur\"}</item>
+        <item>{\"localeName\": \"Özbekçe\", \"name\": \"Oʻzbek\", \"speechCode\": \"uz\", \"translateCode\": \"uz\"}</item>
+        <item>{\"localeName\": \"Yidiş\", \"name\": \"ייִדיש\", \"speechCode\": \"yi\", \"translateCode\": \"yi\"}</item>
+        <item>{\"localeName\": \"Yoruba\", \"name\": \"Yorùbá\", \"speechCode\": \"yo\", \"translateCode\": \"yo\"}</item>
+        <item>{\"localeName\": \"Kantonca\", \"name\": \"粤语\", \"speechCode\": \"yue\", \"translateCode\": \"yue\"}</item>
+        <item>{\"localeName\": \"Zuluca\", \"name\": \"isiZulu\", \"speechCode\": \"zu\", \"translateCode\": \"zu\"}</item>
+    </string-array>
+    <string-array name="translate_languages">
+        <item>{\"localeName\": \"Afrikaans(Güney Afrika)\", \"name\": \"Afrikaans(Suid-Afrika)\", \"speechCode\": \"af-ZA\", \"translateCode\": \"af\"}</item>
+        <item>{\"localeName\": \"Amharca(Etiyopya)\", \"name\": \"አማርኛ(ኢትዮጵያ)\", \"speechCode\": \"am-ET\", \"translateCode\": \"am\"}</item>
+        <item>{\"localeName\": \"Arapça(Birleşik Arap Emirlikleri)\", \"name\": \"العربية(الإمارات العربية المتحدة)\", \"speechCode\": \"ar-AE\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Bahreyn)\", \"name\": \"العربية(البحرين)\", \"speechCode\": \"ar-BH\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Cezayir)\", \"name\": \"العربية(الجزائر)\", \"speechCode\": \"ar-DZ\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Mısır)\", \"name\": \"العربية(مصر)\", \"speechCode\": \"ar-EG\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(İsrail)\", \"name\": \"العربية(إسرائيل)\", \"speechCode\": \"ar-IL\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Irak)\", \"name\": \"العربية(العراق)\", \"speechCode\": \"ar-IQ\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Ürdün)\", \"name\": \"العربية(الأردن)\", \"speechCode\": \"ar-JO\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Kuveyt)\", \"name\": \"العربية(الكويت)\", \"speechCode\": \"ar-KW\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Lübnan)\", \"name\": \"العربية(لبنان)\", \"speechCode\": \"ar-LB\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Libya)\", \"name\": \"العربية(ليبيا)\", \"speechCode\": \"ar-LY\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Fas)\", \"name\": \"العربية(المغرب)\", \"speechCode\": \"ar-MA\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Umman)\", \"name\": \"العربية(عمان)\", \"speechCode\": \"ar-OM\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Filistin Yönetimi)\", \"name\": \"العربية(السلطة الفلسطينية)\", \"speechCode\": \"ar-PS\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Katar)\", \"name\": \"العربية(قطر)\", \"speechCode\": \"ar-QA\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Suudi Arabistan)\", \"name\": \"العربية(المملكة العربية السعودية)\", \"speechCode\": \"ar-SA\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Suriye)\", \"name\": \"العربية(سوريا)\", \"speechCode\": \"ar-SY\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Tunus)\", \"name\": \"العربية(تونس)\", \"speechCode\": \"ar-TN\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Arapça(Yemen)\", \"name\": \"العربية(اليمن)\", \"speechCode\": \"ar-YE\", \"translateCode\": \"ar\"}</item>
+        <item>{\"localeName\": \"Assamca(Hindistan)\", \"name\": \"অসমীয়া(ভাৰত)\", \"speechCode\": \"as-IN\", \"translateCode\": \"as\"}</item>
+        <item>{\"localeName\": \"Azerice(Latin, Azerbaycan)\", \"name\": \"Azərbaycanca(Azərbaycan)\", \"speechCode\": \"az-AZ\", \"translateCode\": \"az\"}</item>
+        <item>{\"localeName\": \"Bulgarca(Bulgaristan)\", \"name\": \"Български(България)\", \"speechCode\": \"bg-BG\", \"translateCode\": \"bg\"}</item>
+        <item>{\"localeName\": \"Bengalce(Hindistan)\", \"name\": \"বাংলা(ভারত)\", \"speechCode\": \"bn-IN\", \"translateCode\": \"bn\"}</item>
+        <item>{\"localeName\": \"Boşnakça(Bosna Hersek)\", \"name\": \"Bosanski(Bosna i Hercegovina)\", \"speechCode\": \"bs-BA\", \"translateCode\": \"bs\"}</item>
+        <item>{\"localeName\": \"Katalanca\", \"name\": \"Català\", \"speechCode\": \"ca-ES\", \"translateCode\": \"ca\"}</item>
+        <item>{\"localeName\": \"Çekçe(Çek Cumhuriyeti)\", \"name\": \"Čeština(Česko)\", \"speechCode\": \"cs-CZ\", \"translateCode\": \"cs\"}</item>
+        <item>{\"localeName\": \"Galce(Birleşik Krallık)\", \"name\": \"Cymraeg(Y Deyrnas Unedig)\", \"speechCode\": \"cy-GB\", \"translateCode\": \"cy\"}</item>
+        <item>{\"localeName\": \"Danca(Danimarka)\", \"name\": \"Dansk(Danmark)\", \"speechCode\": \"da-DK\", \"translateCode\": \"da\"}</item>
+        <item>{\"localeName\": \"Almanca(Avusturya)\", \"name\": \"Deutsch(Österreich)\", \"speechCode\": \"de-AT\", \"translateCode\": \"de\"}</item>
+        <item>{\"localeName\": \"Almanca(İsviçre)\", \"name\": \"Deutsch(Schweiz)\", \"speechCode\": \"de-CH\", \"translateCode\": \"de\"}</item>
+        <item>{\"localeName\": \"Almanca(Almanya)\", \"name\": \"Deutsch(Deutschland)\", \"speechCode\": \"de-DE\", \"translateCode\": \"de\"}</item>
+        <item>{\"localeName\": \"Yunanca(Yunanistan)\", \"name\": \"Ελληνικά(Ελλάδα)\", \"speechCode\": \"el-GR\", \"translateCode\": \"el\"}</item>
+        <item>{\"localeName\": \"İngilizce(Avustralya)\", \"name\": \"English(Australia)\", \"speechCode\": \"en-AU\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(Kanada)\", \"name\": \"English(Canada)\", \"speechCode\": \"en-CA\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(Birleşik Krallık)\", \"name\": \"English(United Kingdom)\", \"speechCode\": \"en-GB\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(Gana)\", \"name\": \"English(Ghana)\", \"speechCode\": \"en-GH\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(Çin Hong Kong ÖİB)\", \"name\": \"English(Hong Kong SAR)\", \"speechCode\": \"en-HK\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(İrlanda)\", \"name\": \"English(Ireland)\", \"speechCode\": \"en-IE\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(Hindistan)\", \"name\": \"English(India)\", \"speechCode\": \"en-IN\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(Kenya)\", \"name\": \"English(Kenya)\", \"speechCode\": \"en-KE\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(Nijerya)\", \"name\": \"English(Nigeria)\", \"speechCode\": \"en-NG\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(Yeni Zelanda)\", \"name\": \"English(New Zealand)\", \"speechCode\": \"en-NZ\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(Filipinler)\", \"name\": \"English(Philippines)\", \"speechCode\": \"en-PH\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(Singapur)\", \"name\": \"English(Singapore)\", \"speechCode\": \"en-SG\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(Tanzanya)\", \"name\": \"English(Tanzania)\", \"speechCode\": \"en-TZ\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(Amerika Birleşik Devletleri)\", \"name\": \"English(United States)\", \"speechCode\": \"en-US\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İngilizce(Güney Afrika)\", \"name\": \"English(South Africa)\", \"speechCode\": \"en-ZA\", \"translateCode\": \"en\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Arjantin)\", \"name\": \"Español(Argentina)\", \"speechCode\": \"es-AR\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Bolivya)\", \"name\": \"Español(Bolivia)\", \"speechCode\": \"es-BO\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Şili)\", \"name\": \"Español(Chile)\", \"speechCode\": \"es-CL\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Kolombiya)\", \"name\": \"Español(Colombia)\", \"speechCode\": \"es-CO\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Kosta Rika)\", \"name\": \"Español(Costa Rica)\", \"speechCode\": \"es-CR\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Küba)\", \"name\": \"Español(Cuba)\", \"speechCode\": \"es-CU\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Dominik Cumhuriyeti)\", \"name\": \"Español(República Dominicana)\", \"speechCode\": \"es-DO\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Ekvador)\", \"name\": \"Español(Ecuador)\", \"speechCode\": \"es-EC\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(İspanya)\", \"name\": \"Español(España)\", \"speechCode\": \"es-ES\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Ekvator Ginesi)\", \"name\": \"Español(Guinea Ecuatorial)\", \"speechCode\": \"es-GQ\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Guatemala)\", \"name\": \"Español(Guatemala)\", \"speechCode\": \"es-GT\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Honduras)\", \"name\": \"Español(Honduras)\", \"speechCode\": \"es-HN\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Meksika)\", \"name\": \"Español(México)\", \"speechCode\": \"es-MX\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Nikaragua)\", \"name\": \"Español(Nicaragua)\", \"speechCode\": \"es-NI\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Panama)\", \"name\": \"Español(Panamá)\", \"speechCode\": \"es-PA\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Peru)\", \"name\": \"Español(Perú)\", \"speechCode\": \"es-PE\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Porto Riko)\", \"name\": \"Español(Puerto Rico)\", \"speechCode\": \"es-PR\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Paraguay)\", \"name\": \"Español(Paraguay)\", \"speechCode\": \"es-PY\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(El Salvador)\", \"name\": \"Español(El Salvador)\", \"speechCode\": \"es-SV\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Amerika Birleşik Devletleri)\", \"name\": \"Español(Estados Unidos)\", \"speechCode\": \"es-US\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Uruguay)\", \"name\": \"Español(Uruguay)\", \"speechCode\": \"es-UY\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"İspanyolca(Venezuela)\", \"name\": \"Español(Venezuela)\", \"speechCode\": \"es-VE\", \"translateCode\": \"es\"}</item>
+        <item>{\"localeName\": \"Estonca(Estonya)\", \"name\": \"Eesti(Eesti)\", \"speechCode\": \"et-EE\", \"translateCode\": \"et\"}</item>
+        <item>{\"localeName\": \"Baskça\", \"name\": \"Euskara\", \"speechCode\": \"eu-ES\", \"translateCode\": \"eu\"}</item>
+        <item>{\"localeName\": \"Farsça(İran)\", \"name\": \"فارسی(ایران)\", \"speechCode\": \"fa-IR\", \"translateCode\": \"fa\"}</item>
+        <item>{\"localeName\": \"Fince(Finlandiya)\", \"name\": \"Suomi(Suomi)\", \"speechCode\": \"fi-FI\", \"translateCode\": \"fi\"}</item>
+        <item>{\"localeName\": \"Filipince(Filipinler)\", \"name\": \"Filipino(Pilipinas)\", \"speechCode\": \"fil-PH\", \"translateCode\": \"fil\"}</item>
+        <item>{\"localeName\": \"Fransızca(Belçika)\", \"name\": \"Français(Belgique)\", \"speechCode\": \"fr-BE\", \"translateCode\": \"fr\"}</item>
+        <item>{\"localeName\": \"Fransızca(Kanada)\", \"name\": \"Français(Canada)\", \"speechCode\": \"fr-CA\", \"translateCode\": \"fr-ca\"}</item>
+        <item>{\"localeName\": \"Fransızca(İsviçre)\", \"name\": \"Français(Suisse)\", \"speechCode\": \"fr-CH\", \"translateCode\": \"fr\"}</item>
+        <item>{\"localeName\": \"Fransızca(Fransa)\", \"name\": \"Français(France)\", \"speechCode\": \"fr-FR\", \"translateCode\": \"fr\"}</item>
+        <item>{\"localeName\": \"İrlandaca(İrlanda)\", \"name\": \"Gaeilge(Éire)\", \"speechCode\": \"ga-IE\", \"translateCode\": \"ga\"}</item>
+        <item>{\"localeName\": \"Galiçyaca\", \"name\": \"Galego\", \"speechCode\": \"gl-ES\", \"translateCode\": \"gl\"}</item>
+        <item>{\"localeName\": \"Guceratça(Hindistan)\", \"name\": \"ગુજરાતી(ભારત)\", \"speechCode\": \"gu-IN\", \"translateCode\": \"gu\"}</item>
+        <item>{\"localeName\": \"İbranice(İsrail)\", \"name\": \"עברית(ישראל)\", \"speechCode\": \"he-IL\", \"translateCode\": \"he\"}</item>
+        <item>{\"localeName\": \"Hintçe(Hindistan)\", \"name\": \"हिन्दी(भारत)\", \"speechCode\": \"hi-IN\", \"translateCode\": \"hi\"}</item>
+        <item>{\"localeName\": \"Hırvatça(Hırvatistan)\", \"name\": \"Hrvatski(Hrvatska)\", \"speechCode\": \"hr-HR\", \"translateCode\": \"hr\"}</item>
+        <item>{\"localeName\": \"Macarca(Macaristan)\", \"name\": \"Magyar(Magyarország)\", \"speechCode\": \"hu-HU\", \"translateCode\": \"hu\"}</item>
+        <item>{\"localeName\": \"Ermenice(Ermenistan)\", \"name\": \"Հայերեն(Հայաստան)\", \"speechCode\": \"hy-AM\", \"translateCode\": \"hy\"}</item>
+        <item>{\"localeName\": \"Endonezce(Endonezya)\", \"name\": \"Bahasa Indonesia(Indonesia)\", \"speechCode\": \"id-ID\", \"translateCode\": \"id\"}</item>
+        <item>{\"localeName\": \"İzlandaca(İzlanda)\", \"name\": \"Íslenska(Ísland)\", \"speechCode\": \"is-IS\", \"translateCode\": \"is\"}</item>
+        <item>{\"localeName\": \"İtalyanca(İsviçre)\", \"name\": \"Italiano(Svizzera)\", \"speechCode\": \"it-CH\", \"translateCode\": \"it\"}</item>
+        <item>{\"localeName\": \"İtalyanca(İtalya)\", \"name\": \"Italiano(Italia)\", \"speechCode\": \"it-IT\", \"translateCode\": \"it\"}</item>
+        <item>{\"localeName\": \"Japonca(Japonya)\", \"name\": \"日本語(日本)\", \"speechCode\": \"ja-JP\", \"translateCode\": \"ja\"}</item>
+        <item>{\"localeName\": \"Cavaca(Latin, Endonezya)\", \"name\": \"Basa Jawa(Indonesia)\", \"speechCode\": \"jv-ID\", \"translateCode\": \"id\"}</item>
+        <item>{\"localeName\": \"Gürcüce(Gürcistan)\", \"name\": \"ქართული(საქართველო)\", \"speechCode\": \"ka-GE\", \"translateCode\": \"ka\"}</item>
+        <item>{\"localeName\": \"Kazakça(Kazakistan)\", \"name\": \"Қазақ тілі(Қазақстан)\", \"speechCode\": \"kk-KZ\", \"translateCode\": \"kk\"}</item>
+        <item>{\"localeName\": \"Kmerce(Kamboçya)\", \"name\": \"ភាសាខ្មែរ(កម្ពុជា)\", \"speechCode\": \"km-KH\", \"translateCode\": \"km\"}</item>
+        <item>{\"localeName\": \"Kannada(Hindistan)\", \"name\": \"ಕನ್ನಡ(ಭಾರತ)\", \"speechCode\": \"kn-IN\", \"translateCode\": \"kn\"}</item>
+        <item>{\"localeName\": \"Korece(Güney Kore)\", \"name\": \"한국어(대한민국)\", \"speechCode\": \"ko-KR\", \"translateCode\": \"ko\"}</item>
+        <item>{\"localeName\": \"Laoca(Laos)\", \"name\": \"ລາວ(ລາວ)\", \"speechCode\": \"lo-LA\", \"translateCode\": \"lo\"}</item>
+        <item>{\"localeName\": \"Litvanca(Litvanya)\", \"name\": \"Lietuvių(Lietuva)\", \"speechCode\": \"lt-LT\", \"translateCode\": \"lt\"}</item>
+        <item>{\"localeName\": \"Letonca(Letonya)\", \"name\": \"Latviešu(Latvija)\", \"speechCode\": \"lv-LV\", \"translateCode\": \"lv\"}</item>
+        <item>{\"localeName\": \"Makedonca(Kuzey Makedonya)\", \"name\": \"Македонски(Северна Македонија)\", \"speechCode\": \"mk-MK\", \"translateCode\": \"mk\"}</item>
+        <item>{\"localeName\": \"Malayalam(Hindistan)\", \"name\": \"മലയാളം(ഇന്ത്യ)\", \"speechCode\": \"ml-IN\", \"translateCode\": \"ml\"}</item>
+        <item>{\"localeName\": \"Moğolca(Moğolistan)\", \"name\": \"Монгол(Монгол)\", \"speechCode\": \"mn-MN\", \"translateCode\": \"mn\"}</item>
+        <item>{\"localeName\": \"Marathi(Hindistan)\", \"name\": \"मराठी(भारत)\", \"speechCode\": \"mr-IN\", \"translateCode\": \"mr\"}</item>
+        <item>{\"localeName\": \"Malayca(Malezya)\", \"name\": \"Bahasa Melayu(Malaysia)\", \"speechCode\": \"ms-MY\", \"translateCode\": \"ms\"}</item>
+        <item>{\"localeName\": \"Maltaca(Malta)\", \"name\": \"Malti(Malta)\", \"speechCode\": \"mt-MT\", \"translateCode\": \"mt\"}</item>
+        <item>{\"localeName\": \"Burmaca(Myanmar)\", \"name\": \"မြန်မာစာ(မြန်မာ)\", \"speechCode\": \"my-MM\", \"translateCode\": \"my\"}</item>
+        <item>{\"localeName\": \"Norveççe(Norveç)\", \"name\": \"Norsk Bokmål(Norge)\", \"speechCode\": \"nb-NO\", \"translateCode\": \"nb\"}</item>
+        <item>{\"localeName\": \"Nepalce(Nepal)\", \"name\": \"नेपाली(नेपाल)\", \"speechCode\": \"ne-NP\", \"translateCode\": \"ne\"}</item>
+        <item>{\"localeName\": \"Felemenkçe(Belçika)\", \"name\": \"Nederlands(België)\", \"speechCode\": \"nl-BE\", \"translateCode\": \"nl\"}</item>
+        <item>{\"localeName\": \"Felemenkçe(Hollanda)\", \"name\": \"Nederlands(Nederland)\", \"speechCode\": \"nl-NL\", \"translateCode\": \"nl\"}</item>
+        <item>{\"localeName\": \"Odia(Hindistan)\", \"name\": \"ଓଡ଼ିଆ(ଭାରତ)\", \"speechCode\": \"or-IN\", \"translateCode\": \"or\"}</item>
+        <item>{\"localeName\": \"Pencapça(Hindistan)\", \"name\": \"ਪੰਜਾਬੀ(ਭਾਰਤ)\", \"speechCode\": \"pa-IN\", \"translateCode\": \"pa\"}</item>
+        <item>{\"localeName\": \"Lehçe(Polonya)\", \"name\": \"Polski(Polska)\", \"speechCode\": \"pl-PL\", \"translateCode\": \"pl\"}</item>
+        <item>{\"localeName\": \"Peştuca(Afganistan)\", \"name\": \"پښتو(افغانستان)\", \"speechCode\": \"ps-AF\", \"translateCode\": \"ps\"}</item>
+        <item>{\"localeName\": \"Portekizce(Brezilya)\", \"name\": \"Português(Brasil)\", \"speechCode\": \"pt-BR\", \"translateCode\": \"pt\"}</item>
+        <item>{\"localeName\": \"Portekizce(Portekiz)\", \"name\": \"Português(Portugal)\", \"speechCode\": \"pt-PT\", \"translateCode\": \"pt-pt\"}</item>
+        <item>{\"localeName\": \"Rumence(Romanya)\", \"name\": \"Română(România)\", \"speechCode\": \"ro-RO\", \"translateCode\": \"ro\"}</item>
+        <item>{\"localeName\": \"Rusça(Rusya)\", \"name\": \"Русский(Россия)\", \"speechCode\": \"ru-RU\", \"translateCode\": \"ru\"}</item>
+        <item>{\"localeName\": \"Sinhala(Sri Lanka)\", \"name\": \"සිංහල(ශ්‍රී ලංකාව)\", \"speechCode\": \"si-LK\", \"translateCode\": \"si\"}</item>
+        <item>{\"localeName\": \"Slovakça(Slovakya)\", \"name\": \"Slovenčina(Slovensko)\", \"speechCode\": \"sk-SK\", \"translateCode\": \"sk\"}</item>
+        <item>{\"localeName\": \"Slovence(Slovenya)\", \"name\": \"Slovenščina(Slovenija)\", \"speechCode\": \"sl-SI\", \"translateCode\": \"sl\"}</item>
+        <item>{\"localeName\": \"Somalice(Somali)\", \"name\": \"Soomaali(Soomaaliya)\", \"speechCode\": \"so-SO\", \"translateCode\": \"so\"}</item>
+        <item>{\"localeName\": \"Arnavutça(Arnavutluk)\", \"name\": \"Shqip(Shqipëri)\", \"speechCode\": \"sq-AL\", \"translateCode\": \"sq\"}</item>
+        <item>{\"localeName\": \"Sırpça(Kiril, Sırbistan)\", \"name\": \"Српски(Србија)\", \"speechCode\": \"sr-RS\", \"translateCode\": \"sr-Cyrl\"}</item>
+        <item>{\"localeName\": \"İsveççe(İsveç)\", \"name\": \"Svenska(Sverige)\", \"speechCode\": \"sv-SE\", \"translateCode\": \"sv\"}</item>
+        <item>{\"localeName\": \"Svahili(Kenya)\", \"name\": \"Kiswahili(Kenya)\", \"speechCode\": \"sw-KE\", \"translateCode\": \"sw\"}</item>
+        <item>{\"localeName\": \"Svahili(Tanzanya)\", \"name\": \"Kiswahili(Tanzania)\", \"speechCode\": \"sw-TZ\", \"translateCode\": \"sw\"}</item>
+        <item>{\"localeName\": \"Tamilce(Hindistan)\", \"name\": \"தமிழ்(இந்தியா)\", \"speechCode\": \"ta-IN\", \"translateCode\": \"ta\"}</item>
+        <item>{\"localeName\": \"Telugu(Hindistan)\", \"name\": \"తెలుగు(భారతదేశం)\", \"speechCode\": \"te-IN\", \"translateCode\": \"te\"}</item>
+        <item>{\"localeName\": \"Tayca(Tayland)\", \"name\": \"ไทย(ประเทศไทย)\", \"speechCode\": \"th-TH\", \"translateCode\": \"th\"}</item>
+        <item>{\"localeName\": \"Türkçe(Türkiye)\", \"name\": \"Türkçe(Türkiye)\", \"speechCode\": \"tr-TR\", \"translateCode\": \"tr\"}</item>
+        <item>{\"localeName\": \"Ukraynaca(Ukrayna)\", \"name\": \"Українська(Україна)\", \"speechCode\": \"uk-UA\", \"translateCode\": \"uk\"}</item>
+        <item>{\"localeName\": \"Urduca(Hindistan)\", \"name\": \"اردو(بھارت)\", \"speechCode\": \"ur-IN\", \"translateCode\": \"ur\"}</item>
+        <item>{\"localeName\": \"Özbekçe(Latin, Özbekistan)\", \"name\": \"Oʻzbekcha(Oʻzbekiston)\", \"speechCode\": \"uz-UZ\", \"translateCode\": \"uz\"}</item>
+        <item>{\"localeName\": \"Vietnamca(Vietnam)\", \"name\": \"Tiếng Việt(Việt Nam)\", \"speechCode\": \"vi-VN\", \"translateCode\": \"vi\"}</item>
+        <item>{\"localeName\": \"Çince(Wu, Basitleştirilmiş)\", \"name\": \"中文(吴语，简体)\", \"speechCode\": \"wuu-CN\", \"translateCode\": \"zh-Hans\"}</item>
+        <item>{\"localeName\": \"Çince(Kanton, Basitleştirilmiş)\", \"name\": \"中文(粤语，简体)\", \"speechCode\": \"yue-CN\", \"translateCode\": \"zh-Hans\"}</item>
+        <item>{\"localeName\": \"Çince(Mandarin, Basitleştirilmiş)\", \"name\": \"中文(普通话，简体)\", \"speechCode\": \"zh-CN\", \"translateCode\": \"zh-Hans\"}</item>
+        <item>{\"localeName\": \"Çince(Jilu Mandarin, Basitleştirilmiş)\", \"name\": \"中文(冀鲁官话，简体)\", \"speechCode\": \"zh-CN-shandong\", \"translateCode\": \"zh-Hans\"}</item>
+        <item>{\"localeName\": \"Çince(Güneybatı Mandarin, Basitleştirilmiş)\", \"name\": \"中文(西南普通话，简体)\", \"speechCode\": \"zh-CN-sichuan\", \"translateCode\": \"zh-Hans\"}</item>
+        <item>{\"localeName\": \"Çince(Kanton, Geleneksel)\", \"name\": \"中文(粵語，繁體)\", \"speechCode\": \"zh-HK\", \"translateCode\": \"zh-Hant\"}</item>
+        <item>{\"localeName\": \"Çince(Tayvan Mandarin, Geleneksel)\", \"name\": \"中文(台灣普通話，繁體)\", \"speechCode\": \"zh-TW\", \"translateCode\": \"zh-Hant\"}</item>
+        <item>{\"localeName\": \"Zuluca(Güney Afrika)\", \"name\": \"isiZulu(iNingizimu Afrika)\", \"speechCode\": \"zu-ZA\", \"translateCode\": \"zu\"}</item>
+    </string-array>
+</resources>

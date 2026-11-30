@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/primary_background" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_recording_top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="20.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@mipmap/ai_meeting_top_recording" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/tv_top_record_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="sans-serif" android:layout_marginStart="3.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="right" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_language" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="13.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/tv_language" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="英语(美国)" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="16.0dip" android:paddingVertical="8.0dip" />
+                <ImageView android:layout_width="10.0dip" android:layout_height="5.0dip" android:src="@mipmap/arrow_down" android:layout_marginStart="11.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_detail_show_top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="12.0dip">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:id="@id/iv_back" android:layout_width="31.0dip" android:layout_height="40.0dip" android:src="@mipmap/back" android:layout_centerVertical="true" android:paddingHorizontal="8.0dip" android:paddingVertical="12.5dip" />
+            <ImageView android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@mipmap/ai_meeting_top_recording" android:layout_marginStart="1.5dip" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/tv_detail_top_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="sans-serif" android:layout_marginStart="3.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/iv_ai_summary" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@mipmap/ai_summary" android:layout_marginEnd="16.0dip" />
+            <ImageView android:id="@id/iv_meeting_mind" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@mipmap/icon_mind" android:tint="@color/text_color_hint" android:layout_marginEnd="16.0dip" />
+            <ImageView android:id="@id/iv_share_copy" android:padding="8.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@mipmap/icon_share_copy" android:layout_marginEnd="16.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginHorizontal="20.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:id="@id/tv_meeting_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/new_record" android:fontFamily="sans-serif-medium" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+            <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_marginTop="0.5dip" android:src="@mipmap/record_start_time" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/text_color_hint" android:id="@id/tv_meeting_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:fontFamily="sans-serif" android:layout_marginStart="3.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_meeting_location" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.5dip">
+            <ImageView android:layout_width="10.0dip" android:layout_height="wrap_content" android:layout_marginTop="0.5dip" android:src="@mipmap/icon_location" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/nav_text_normal" android:id="@id/tv_meeting_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif" android:layout_marginStart="3.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="@color/personal_divider" android:layout_width="fill_parent" android:layout_height="0.30000007dip" android:layout_marginTop="10.0dip" android:layout_marginHorizontal="15.0dip" />
+    <HorizontalScrollView android:id="@id/scroll_view_photo" android:visibility="gone" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="20.0dip" android:paddingVertical="15.0dip">
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_photo" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </HorizontalScrollView>
+    <androidx.core.widget.NestedScrollView android:id="@id/scroll_view_meeting_content" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="10.0dip" android:layout_weight="1.0" android:layout_marginHorizontal="20.0dip">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_content_list" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_recording" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="10.0dip" android:paddingHorizontal="10.0dip">
+        <TextView android:textSize="11.0sp" android:textColor="@color/primary_text_color" android:id="@id/tv_record_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginHorizontal="50.0dip">
+            <ImageView android:layout_width="fill_parent" android:layout_height="1.0dip" android:src="@mipmap/recording_bg" android:layout_centerInParent="true" android:layout_marginHorizontal="10.0dip" />
+            <net.bitdynamic.bitdynamicapp.component.SoundWaveView android:id="@id/sound_wave_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="70.0dip" android:layout_height="wrap_content">
+                <ImageView android:id="@id/iv_take_photo" android:padding="15.0dip" android:layout_width="56.0dip" android:layout_height="54.0dip" android:layout_marginTop="45.0dip" android:src="@mipmap/icon_camera" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_centerInParent="true">
+                <ImageView android:id="@id/iv_record_state" android:padding="10.0dip" android:layout_width="70.0dip" android:layout_height="70.0dip" android:src="@mipmap/record_pause2" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:id="@id/tv_record_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="@string/pause" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <View android:padding="10.0dip" android:layout_width="70.0dip" android:layout_height="60.0dip" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/color_end" android:gravity="center" android:id="@id/tv_record_end" android:layout_width="70.0dip" android:layout_height="wrap_content" android:text="@string/end" android:layout_alignParentEnd="true" android:paddingVertical="10.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_bottom_play" android:background="@drawable/grid_normal_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="20.0dip" android:layout_marginHorizontal="20.0dip">
+        <ImageView android:id="@id/iv_play_state" android:layout_width="50.0dip" android:layout_height="46.0dip" android:src="@mipmap/dialogue_stop" android:paddingStart="8.0dip" android:paddingEnd="10.0dip" android:paddingVertical="8.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="9.0dip" android:paddingVertical="8.0dip">
+            <net.bitdynamic.bitdynamicapp.component.AudioWaveProgressBar android:id="@id/progress_bar_record" android:layout_width="fill_parent" android:layout_height="30.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textColor="@color/nav_text_normal" android:id="@id/tv_play_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:fontFamily="sans-serif" android:layout_marginStart="15.0dip" android:layout_marginEnd="12.0dip" />
+    </LinearLayout>
+</LinearLayout>

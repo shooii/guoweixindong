@@ -1,0 +1,43 @@
+package io.netty.channel.kqueue;
+
+import io.netty.util.internal.ObjectUtil;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes3.dex */
+public final class AcceptFilter {
+    static final AcceptFilter PLATFORM_UNSUPPORTED = new AcceptFilter("", "");
+    private final String filterArgs;
+    private final String filterName;
+
+    public AcceptFilter(String str, String str2) {
+        this.filterName = (String) ObjectUtil.checkNotNull(str, "filterName");
+        this.filterArgs = (String) ObjectUtil.checkNotNull(str2, "filterArgs");
+    }
+
+    public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof AcceptFilter)) {
+            return false;
+        }
+        AcceptFilter acceptFilter = (AcceptFilter) obj;
+        return this.filterName.equals(acceptFilter.filterName) && this.filterArgs.equals(acceptFilter.filterArgs);
+    }
+
+    public String filterArgs() {
+        return this.filterArgs;
+    }
+
+    public String filterName() {
+        return this.filterName;
+    }
+
+    public int hashCode() {
+        return ((this.filterName.hashCode() + 31) * 31) + this.filterArgs.hashCode();
+    }
+
+    public String toString() {
+        return this.filterName + ", " + this.filterArgs;
+    }
+}

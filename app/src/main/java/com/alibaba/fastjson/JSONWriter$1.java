@@ -1,0 +1,70 @@
+package com.alibaba.fastjson;
+
+import com.alibaba.fastjson.serializer.SerializerFeature;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes.dex */
+public /* synthetic */ class JSONWriter$1 {
+    static final /* synthetic */ int[] $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature;
+
+    static {
+        int[] iArr = new int[SerializerFeature.values().length];
+        $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature = iArr;
+        try {
+            iArr[SerializerFeature.UseISO8601DateFormat.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature[SerializerFeature.WriteMapNullValue.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature[SerializerFeature.WriteNullListAsEmpty.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature[SerializerFeature.WriteNullStringAsEmpty.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature[SerializerFeature.WriteNullNumberAsZero.ordinal()] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature[SerializerFeature.WriteNullBooleanAsFalse.ordinal()] = 6;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature[SerializerFeature.BrowserCompatible.ordinal()] = 7;
+        } catch (NoSuchFieldError unused7) {
+        }
+        try {
+            $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature[SerializerFeature.WriteClassName.ordinal()] = 8;
+        } catch (NoSuchFieldError unused8) {
+        }
+        try {
+            $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature[SerializerFeature.WriteNonStringValueAsString.ordinal()] = 9;
+        } catch (NoSuchFieldError unused9) {
+        }
+        try {
+            $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature[SerializerFeature.WriteEnumUsingToString.ordinal()] = 10;
+        } catch (NoSuchFieldError unused10) {
+        }
+        try {
+            $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature[SerializerFeature.NotWriteRootClassName.ordinal()] = 11;
+        } catch (NoSuchFieldError unused11) {
+        }
+        try {
+            $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature[SerializerFeature.IgnoreErrorGetter.ordinal()] = 12;
+        } catch (NoSuchFieldError unused12) {
+        }
+        try {
+            $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature[SerializerFeature.WriteDateUseDateFormat.ordinal()] = 13;
+        } catch (NoSuchFieldError unused13) {
+        }
+        try {
+            $SwitchMap$com$alibaba$fastjson$serializer$SerializerFeature[SerializerFeature.BeanToArray.ordinal()] = 14;
+        } catch (NoSuchFieldError unused14) {
+        }
+    }
+}

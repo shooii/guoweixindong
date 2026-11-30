@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?homeBackground" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_back" android:layout_width="55.0dip" android:layout_height="40.0dip" android:src="@mipmap/back" android:layout_centerVertical="true" android:paddingHorizontal="20.0dip" android:paddingVertical="12.5dip" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/menu_feedback" android:layout_centerInParent="true" android:fontFamily="sans-serif-medium" />
+    </RelativeLayout>
+    <ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="184.0dip" android:layout_height="231.0dip" android:layout_marginTop="100.0dip" android:layout_marginBottom="69.0dip" android:src="@mipmap/server_email_img" />
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textColor="@color/add_device_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:text="@string/server_support_content" android:lineSpacingExtra="2.0dip" android:fontFamily="sans-serif" android:layout_marginHorizontal="20.0dip" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/server_support_email" android:fontFamily="sans-serif" android:layout_marginStart="20.0dip" android:layout_marginVertical="6.0dip" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:paddingHorizontal="20.0dip">
+                <ImageView android:layout_width="wrap_content" android:layout_height="12.0dip" android:src="?iconEmail" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/save_color" android:id="@id/tv_server_email" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="support@bitdynamic.co" android:fontFamily="sans-serif" android:layout_marginStart="6.0dip" android:layout_marginEnd="4.0dip" />
+                <ImageView android:id="@id/iv_email_copy" android:padding="4.0dip" android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="?iconCopy" />
+            </LinearLayout>
+            <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/violation_report_email" android:fontFamily="sans-serif" android:layout_marginStart="20.0dip" android:layout_marginVertical="6.0dip" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="100.0dip" android:paddingHorizontal="20.0dip">
+                <ImageView android:layout_width="wrap_content" android:layout_height="12.0dip" android:src="?iconEmail" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/save_color" android:id="@id/tv_violation_report_email" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="jubao@bitdynamic.co" android:fontFamily="sans-serif" android:layout_marginStart="6.0dip" android:layout_marginEnd="4.0dip" />
+                <ImageView android:id="@id/iv_email_copy1" android:padding="4.0dip" android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="?iconCopy" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

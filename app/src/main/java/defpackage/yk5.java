@@ -1,0 +1,122 @@
+package defpackage;
+
+import java.io.Closeable;
+import java.io.IOException;
+import java.io.InputStream;
+import java.nio.charset.Charset;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes3.dex */
+public final class yk5 implements Closeable {
+    public static final Charset f = Charset.forName("US-ASCII");
+    public final InputStream a;
+    public final Charset b;
+    public byte[] c;
+    public int d;
+    public int e;
+
+    public yk5(InputStream inputStream, Charset charset, byte b) {
+        if (inputStream == null || charset == null) {
+            throw null;
+        }
+        if (!charset.equals(f)) {
+            xm5.a("Unsupported encoding");
+            throw null;
+        }
+        this.a = inputStream;
+        this.b = charset;
+        this.c = new byte[8192];
+    }
+
+    public static /* synthetic */ Charset b(yk5 yk5Var) {
+        return yk5Var.b;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:21:0x002f  */
+    public final String a() {
+        int i;
+        byte[] bArr;
+        int i2;
+        synchronized (this.a) {
+            try {
+                if (this.c == null) {
+                    throw new IOException("LineReader is closed");
+                }
+                if (this.d >= this.e) {
+                    e();
+                }
+                for (int i3 = this.d; i3 != this.e; i3++) {
+                    byte[] bArr2 = this.c;
+                    if (bArr2[i3] == 10) {
+                        int i4 = this.d;
+                        if (i3 != i4) {
+                            i2 = i3 - 1;
+                            if (bArr2[i2] != 13) {
+                                i2 = i3;
+                            }
+                        } else {
+                            i2 = i3;
+                        }
+                        String str = new String(bArr2, i4, i2 - i4, this.b.name());
+                        this.d = i3 + 1;
+                        return str;
+                    }
+                }
+                yk5$a yk5_a = new yk5$a(this, (this.e - this.d) + 80);
+                loop1: while (true) {
+                    byte[] bArr3 = this.c;
+                    int i5 = this.d;
+                    yk5_a.write(bArr3, i5, this.e - i5);
+                    this.e = -1;
+                    e();
+                    i = this.d;
+                    while (i != this.e) {
+                        bArr = this.c;
+                        if (bArr[i] == 10) {
+                            break loop1;
+                        }
+                        i++;
+                    }
+                }
+                int i6 = this.d;
+                if (i != i6) {
+                    yk5_a.write(bArr, i6, i - i6);
+                }
+                this.d = i + 1;
+                return yk5_a.toString();
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+        synchronized (this.a) {
+            try {
+                if (this.c != null) {
+                    this.c = null;
+                    this.a.close();
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    public final void e() throws IOException {
+        InputStream inputStream = this.a;
+        byte[] bArr = this.c;
+        int i = inputStream.read(bArr, 0, bArr.length);
+        if (i == -1) {
+            xk5.a();
+        } else {
+            this.d = 0;
+            this.e = i;
+        }
+    }
+
+    public yk5(InputStream inputStream, Charset charset) {
+        this(inputStream, charset, (byte) 0);
+    }
+}

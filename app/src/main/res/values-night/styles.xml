@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.BitDynamicApp" parent="@style/Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="aiChatVoiceInputBg">@color/personal_divider</item>
+        <item name="colorPrimary">@color/primary_color</item>
+        <item name="colorSecondary">@color/text_color_hint</item>
+        <item name="homeBackground">@color/primary_background</item>
+        <item name="homeTranslateMenuBg">@drawable/home_translate_menu_bg</item>
+        <item name="iconCopy">@mipmap/icon_copy</item>
+        <item name="iconCross">@mipmap/icon_cross</item>
+        <item name="iconEmail">@mipmap/icon_email</item>
+        <item name="iconExchange1">@mipmap/exchange1</item>
+        <item name="iconPartition">@mipmap/icon_partition</item>
+        <item name="iconSetting">@mipmap/interpretation_setting</item>
+        <item name="isLightTheme">false</item>
+        <item name="loginBackground">@mipmap/splash_bg</item>
+        <item name="loginLogo">@mipmap/login_logo_hw</item>
+        <item name="useEarphone1">@mipmap/person_with_earphone1</item>
+        <item name="useEarphone2">@mipmap/person_with_earphone2</item>
+        <item name="usePhone">@mipmap/person_with_phone</item>
+    </style>
+    <style name="Theme.Material3.DayNight.NoActionBar" parent="@style/Theme.Material3.Dark.NoActionBar" />
+</resources>

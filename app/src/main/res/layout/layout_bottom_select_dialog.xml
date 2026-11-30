@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="bottom" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/ll_remain" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/item_device_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_a_map" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/a_map" android:paddingVertical="12.0dip" />
+            <View android:background="@color/personal_divider" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_baidu_map" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/baidu_map" android:paddingVertical="12.0dip" />
+            <View android:background="@color/personal_divider" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        </LinearLayout>
+        <TextView android:gravity="center" android:id="@id/tv_dialog_cancel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/dialog_cancel" android:paddingVertical="15.0dip" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,21 @@
+package com.amap.api.col.s;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes.dex */
+public class cs$2$1 extends Thread {
+    final /* synthetic */ cs$2 a;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public cs$2$1(cs$2 cs_2, Runnable runnable, String str) {
+        super(runnable, str);
+        this.a = cs_2;
+    }
+
+    @Override // java.lang.Thread, java.lang.Runnable
+    public final void run() {
+        try {
+            super.run();
+        } catch (Throwable unused) {
+        }
+    }
+}

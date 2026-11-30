@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/item_device_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_item_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="25.0dip" android:paddingVertical="12.0dip">
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/item_call_title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="" android:maxLines="1" android:layout_weight="1.0" android:fontFamily="sans-serif-medium" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/text_color_hint" android:id="@id/item_call_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif" android:layout_marginStart="10.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip">
+            <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_marginTop="1.0dip" android:src="@mipmap/record_start_time" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/text_color_hint" android:id="@id/item_call_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif" android:layout_marginStart="4.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_play_progress" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+            <TextView android:textSize="10.0sp" android:textColor="@color/text_color_hint" android:id="@id/tv_play_current" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:fontFamily="sans-serif" />
+            <SeekBar android:id="@id/seek_bar" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxHeight="2.0dip" android:progressDrawable="@drawable/seekbar_progress_audio" android:minHeight="2.0dip" android:thumb="@null" android:layout_weight="1.0" android:layout_marginHorizontal="6.0dip" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/text_color_hint" android:id="@id/tv_play_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:fontFamily="sans-serif" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@id/ll_item_delete" android:layout_width="80.0dip" android:layout_height="fill_parent">
+        <View android:background="@color/nav_text_normal" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/color_end" android:gravity="center" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/delete" />
+    </LinearLayout>
+</LinearLayout>

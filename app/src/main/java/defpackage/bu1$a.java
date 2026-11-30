@@ -1,0 +1,15 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes.dex */
+public enum bu1$a {
+    PENALTY_LOG,
+    PENALTY_DEATH,
+    DETECT_FRAGMENT_REUSE,
+    DETECT_FRAGMENT_TAG_USAGE,
+    DETECT_WRONG_NESTED_HIERARCHY,
+    DETECT_RETAIN_INSTANCE_USAGE,
+    DETECT_SET_USER_VISIBLE_HINT,
+    DETECT_TARGET_FRAGMENT_USAGE,
+    DETECT_WRONG_FRAGMENT_CONTAINER
+}

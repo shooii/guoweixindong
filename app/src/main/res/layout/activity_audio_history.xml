@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/main" android:background="@color/primary_background" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_back" android:layout_width="55.0dip" android:layout_height="40.0dip" android:src="@mipmap/back" android:layout_centerVertical="true" android:paddingHorizontal="20.0dip" android:paddingVertical="12.5dip" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/call_history" android:layout_weight="1.0" android:fontFamily="sans-serif-medium" />
+        <View android:layout_width="55.0dip" android:layout_height="40.0dip" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:visibility="gone" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="20.0dip" android:layout_weight="1.0" android:layout_marginHorizontal="20.0dip" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_no_list" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <ImageView android:layout_width="200.0dip" android:layout_height="125.0dip" android:src="@mipmap/simultaneous_no_started" />
+    </LinearLayout>
+</LinearLayout>

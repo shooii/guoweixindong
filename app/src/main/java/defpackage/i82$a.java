@@ -1,0 +1,19 @@
+package defpackage;
+
+import com.google.common.collect.r;
+import java.io.Serializable;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes3.dex */
+public class i82$a implements Serializable {
+    private static final long serialVersionUID = 0;
+    final r map;
+
+    public i82$a(r rVar) {
+        this.map = rVar;
+    }
+
+    public Object readResolve() {
+        return this.map.entrySet();
+    }
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:fitsSystemWindows="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.journeyapps.barcodescanner.DecoratedBarcodeView android:id="@id/zxing_barcode_scanner" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <net.bitdynamic.bitdynamicapp.component.ScanMaskView android:id="@id/scan_mask_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:id="@id/layout_top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dip">
+        <ImageView android:id="@id/iv_back" android:layout_width="55.0dip" android:layout_height="40.0dip" android:src="@mipmap/back" android:tint="@color/login_text_color" android:layout_centerVertical="true" android:paddingHorizontal="20.0dip" android:paddingVertical="12.5dip" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/login_text_color" android:id="@id/tv_top_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/scan_activate" android:layout_centerInParent="true" android:fontFamily="sans-serif-medium" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_below="@id/layout_top" android:layout_marginHorizontal="20.0dip">
+        <ImageView android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@mipmap/img_default_model" android:tint="@color/primary_color" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/login_text_color" android:id="@id/tv_device_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:fontFamily="sans-serif" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/login_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/scan_qrcode" android:fontFamily="sans-serif-medium" android:layout_marginVertical="10.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="220.0dip" android:layout_marginHorizontal="24.0dip">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="240.0dip">
+            <View android:layout_gravity="center_horizontal" android:id="@id/scan_area" android:background="@android:color/transparent" android:layout_width="240.0dip" android:layout_height="240.0dip" />
+            <ImageView android:layout_gravity="center|top" android:id="@id/iv_scan_line" android:layout_width="266.0dip" android:layout_height="20.0dip" android:src="@drawable/scan_ic_light" android:scaleType="fitXY" />
+        </FrameLayout>
+        <ImageView android:id="@id/iv_gallery" android:padding="10.0dip" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/scan_ic_picture" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/primary_color" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:text="@string/important_tips" android:fontFamily="sans-serif-medium" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/login_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="@string/scan_tips" android:fontFamily="sans-serif" />
+    </LinearLayout>
+</RelativeLayout>

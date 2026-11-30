@@ -1,0 +1,19 @@
+package okio;
+
+import defpackage.ts0;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes4.dex */
+public final class FileSystem$Companion {
+    public /* synthetic */ FileSystem$Companion(ts0 ts0Var) {
+        this();
+    }
+
+    public final FileSystem get(java.nio.file.FileSystem fileSystem) {
+        fileSystem.getClass();
+        return new NioFileSystemWrappingFileSystem(fileSystem);
+    }
+
+    private FileSystem$Companion() {
+    }
+}

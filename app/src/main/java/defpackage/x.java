@@ -1,0 +1,20 @@
+package defpackage;
+
+import android.view.View;
+import android.view.View$OnClickListener;
+import net.bitdynamic.bitdynamicapp.view.AMapLiteActivity;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes4.dex */
+public final /* synthetic */ class x implements View$OnClickListener {
+    public final /* synthetic */ mm0 a;
+
+    public /* synthetic */ x(mm0 mm0Var) {
+        this.a = mm0Var;
+    }
+
+    @Override // android.view.View$OnClickListener
+    public final void onClick(View view) {
+        AMapLiteActivity.L0(this.a, view);
+    }
+}

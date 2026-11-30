@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"> // 在布局文件中 <androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" android:elevation="0.0dip" app:cardCornerRadius="5.0dip">
+        <ImageView android:id="@id/iv_item_photo" android:layout_width="70.0dip" android:layout_height="70.0dip" android:scaleType="centerCrop" />
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

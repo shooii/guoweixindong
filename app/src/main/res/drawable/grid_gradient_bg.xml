@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="14.0dip" />
+                    <gradient android:startColor="@color/effect_grid_start" android:endColor="@color/effect_grid_end" android:angle="270.0" android:type="linear" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="14.0dip" />
+                    <solid android:color="?android:colorControlHighlight" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="14.0dip" />
+            <gradient android:startColor="@color/effect_grid_start" android:endColor="@color/effect_grid_end" android:angle="270.0" android:type="linear" />
+        </shape>
+    </item>
+</selector>

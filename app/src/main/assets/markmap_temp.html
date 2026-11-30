@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Markmap</title>
+  <style>
+    .markmap {width: 100vh; height: 100vh}
+    .markmap-foreign > div {
+        color: {{markmap-text-color}};
+     }
+  </style>
+  <script src="./markmap-autoloader.js"></script>
+</head>
+<body>
+      <!-- Wrap Markdown source in `.markmap` elements -->
+      <div class="markmap">
+          <script type="text/template">
+              {{MARKDOWN}}
+          </script>
+      </div>
+      
+</body>
+</html>

@@ -1,0 +1,44 @@
+package com.umeng.analytics.pro;
+
+import android.content.ComponentName;
+import android.content.ServiceConnection;
+import android.os.IBinder;
+import java.util.concurrent.LinkedBlockingQueue;
+import java.util.concurrent.TimeUnit;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes3.dex */
+public final class bq$a implements ServiceConnection {
+    boolean a;
+    private final LinkedBlockingQueue<IBinder> b;
+
+    private bq$a() {
+        this.a = false;
+        this.b = new LinkedBlockingQueue<>();
+    }
+
+    public IBinder a() throws InterruptedException {
+        if (this.a) {
+            mq5.a();
+            return null;
+        }
+        this.a = true;
+        return this.b.poll(5L, TimeUnit.SECONDS);
+    }
+
+    @Override // android.content.ServiceConnection
+    public void onServiceConnected(ComponentName componentName, IBinder iBinder) {
+        try {
+            this.b.put(iBinder);
+        } catch (InterruptedException unused) {
+        }
+    }
+
+    public /* synthetic */ bq$a(bq$1 bq_1) {
+        this();
+    }
+
+    @Override // android.content.ServiceConnection
+    public void onServiceDisconnected(ComponentName componentName) {
+    }
+}

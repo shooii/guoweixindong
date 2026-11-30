@@ -1,0 +1,47 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes.dex */
+public abstract class wc0 {
+    public static String a(int i) {
+        switch (i) {
+            case 0:
+                return "fieldReader0";
+            case 1:
+                return "fieldReader1";
+            case 2:
+                return "fieldReader2";
+            case 3:
+                return "fieldReader3";
+            case 4:
+                return "fieldReader4";
+            case 5:
+                return "fieldReader5";
+            case 6:
+                return "fieldReader6";
+            case 7:
+                return "fieldReader7";
+            case 8:
+                return "fieldReader8";
+            case 9:
+                return "fieldReader9";
+            case 10:
+                return "fieldReader10";
+            case 11:
+                return "fieldReader11";
+            case 12:
+                return "fieldReader12";
+            case 13:
+                return "fieldReader13";
+            case 14:
+                return "fieldReader14";
+            case 15:
+                return "fieldReader15";
+            default:
+                char[] cArr = new char[h52.l(i) + 11];
+                "fieldReader".getChars(0, 11, cArr, 0);
+                h52.q(cArr, 11, i);
+                return new String(cArr);
+        }
+    }
+}

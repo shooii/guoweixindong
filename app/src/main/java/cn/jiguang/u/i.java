@@ -1,0 +1,69 @@
+package cn.jiguang.u;
+
+import android.util.Base64;
+import com.bluetrum.devicemanager.cmd.Command;
+import java.io.UnsupportedEncodingException;
+import javax.crypto.Cipher;
+import javax.crypto.spec.IvParameterSpec;
+import javax.crypto.spec.SecretKeySpec;
+
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes.dex */
+public class i {
+    public static final String a = cn.jiguang.s.a.b(new byte[]{87, 84, 99});
+    public static final String b = cn.jiguang.s.a.b(new byte[]{73, 83, 66, Command.INFO_BASS_ENGINE_VALUE, 99, 91, 75, 57, Command.COMMAND_GESTURE_SPECIFIC_SCENE_REPORT, 123, 99, 74, 61, 70, 112, 84, 68, 112, 102, 113});
+    public static final String c = cn.jiguang.s.a.b(new byte[]{91, 85, 5});
+    public static final String d = cn.jiguang.s.a.b(new byte[]{99, 104, 88, Command.COMMAND_WORK_MODE, Command.COMMAND_DEVICE_INFO});
+
+    public static synchronized byte[] a(byte[] bArr, String str, String str2, boolean z) {
+        if (str == null) {
+            return null;
+        }
+        try {
+            SecretKeySpec secretKeySpec = new SecretKeySpec(b(str, "UTF-8"), a);
+            IvParameterSpec ivParameterSpecA = a(str2.getBytes("UTF-8"));
+            Cipher cipher = Cipher.getInstance(b);
+            cipher.init(z ? 1 : 2, secretKeySpec, ivParameterSpecA);
+            return cipher.doFinal(bArr);
+        } catch (Throwable unused) {
+            return null;
+        }
+    }
+
+    private static byte[] b(String str, String str2) throws UnsupportedEncodingException {
+        byte[] bArr = new byte[str.length()];
+        byte[] bytes = str.substring(0, str.length() / 2).getBytes(str2);
+        byte[] bytes2 = str.substring(str.length() / 2).getBytes(str2);
+        System.arraycopy(bytes, 0, bArr, 0, bytes.length);
+        System.arraycopy(bytes2, 0, bArr, bytes.length, bytes2.length);
+        return bArr;
+    }
+
+    public static String a(String str, String str2) {
+        try {
+            return new String(a(str, str2, str2));
+        } catch (Throwable unused) {
+            cn.jiguang.t.b.e("", "Unexpected - failed to AES decrypt.");
+            return "";
+        }
+    }
+
+    public static String a(byte[] bArr, String str, String str2) {
+        return Base64.encodeToString(a(bArr, str, str2, true), 2);
+    }
+
+    private static IvParameterSpec a(byte[] bArr) {
+        try {
+            return (IvParameterSpec) a(IvParameterSpec.class, new Object[]{bArr}, (Class<?>[]) new Class[]{byte[].class});
+        } catch (Throwable unused) {
+            return null;
+        }
+    }
+
+    public static byte[] a(String str, String str2, String str3) {
+        return a(Base64.decode(str, 2), str2, str3, false);
+    }
+
+    private static <T> T a(Class<T> cls, Object[] objArr, Class<?>[] clsArr) {
+        return cls.getConstructor(clsArr).newInstance(objArr);
+    }
+}

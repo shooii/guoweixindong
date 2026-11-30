@@ -1,0 +1,32 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes3.dex */
+public final class rv6 implements g63 {
+    public static final rv6 a = new rv6();
+
+    static {
+        oi1$b oi1_bA = oi1.a("cameraId");
+        qd6 qd6Var = new qd6();
+        qd6Var.a(1);
+        oi1_bA.b(qd6Var.b()).a();
+        oi1$b oi1_bA2 = oi1.a("physicalCameraIds");
+        qd6 qd6Var2 = new qd6();
+        qd6Var2.a(2);
+        oi1_bA2.b(qd6Var2.b()).a();
+        oi1$b oi1_bA3 = oi1.a("deviceModel");
+        qd6 qd6Var3 = new qd6();
+        qd6Var3.a(3);
+        oi1_bA3.b(qd6Var3.b()).a();
+        oi1$b oi1_bA4 = oi1.a("enableMlDenoiser");
+        qd6 qd6Var4 = new qd6();
+        qd6Var4.a(4);
+        oi1_bA4.b(qd6Var4.b()).a();
+    }
+
+    @Override // defpackage.d81
+    public final /* bridge */ /* synthetic */ void a(Object obj, Object obj2) {
+        ch5.a(obj);
+        throw null;
+    }
+}

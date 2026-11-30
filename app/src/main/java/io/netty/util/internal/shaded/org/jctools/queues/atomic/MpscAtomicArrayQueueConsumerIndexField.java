@@ -1,0 +1,27 @@
+package io.netty.util.internal.shaded.org.jctools.queues.atomic;
+
+import java.util.concurrent.atomic.AtomicLongFieldUpdater;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes4.dex */
+abstract class MpscAtomicArrayQueueConsumerIndexField<E> extends MpscAtomicArrayQueueL2Pad<E> {
+    private static final AtomicLongFieldUpdater<MpscAtomicArrayQueueConsumerIndexField> C_INDEX_UPDATER = AtomicLongFieldUpdater.newUpdater(MpscAtomicArrayQueueConsumerIndexField.class, "consumerIndex");
+    private volatile long consumerIndex;
+
+    public MpscAtomicArrayQueueConsumerIndexField(int i) {
+        super(i);
+    }
+
+    public final long lpConsumerIndex() {
+        return this.consumerIndex;
+    }
+
+    @Override // io.netty.util.internal.shaded.org.jctools.queues.IndexedQueueSizeUtil$IndexedQueue
+    public final long lvConsumerIndex() {
+        return this.consumerIndex;
+    }
+
+    public final void soConsumerIndex(long j) {
+        C_INDEX_UPDATER.lazySet(this, j);
+    }
+}

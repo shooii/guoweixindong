@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/interpretation_translate_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:backgroundTint="#90000000"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_close" android:padding="6.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="5.0dip" android:src="@mipmap/icon_im_close" android:layout_marginStart="15.0dip" android:layout_marginEnd="5.0dip" />
+        <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <ImageView android:id="@id/iv_record_state" android:padding="6.0dip" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="5.0dip" android:src="@mipmap/icon_voice_play" android:layout_marginEnd="5.0dip" />
+        <ImageView android:id="@id/iv_back" android:padding="6.0dip" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="5.0dip" android:src="@drawable/icon_stop_pip" android:tint="@color/grey" android:layout_marginStart="5.0dip" android:layout_marginEnd="15.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="16.0dip">
+        <androidx.core.widget.NestedScrollView android:id="@id/scroll_view_origin" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="60.0dip">
+            <TextView android:textSize="16.0sp" android:textColor="@color/login_text_color" android:id="@id/tv_origin_text" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fontFamily="sans-serif" />
+        </androidx.core.widget.NestedScrollView>
+        <View android:background="#802d2d2d" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginVertical="3.0dip" />
+        <androidx.core.widget.NestedScrollView android:id="@id/scroll_view_translate" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="60.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/primary_color" android:id="@id/tv_translate_text" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fontFamily="sans-serif" />
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="10.0dip">
+        <ImageView android:id="@id/home_top_device_list" android:padding="10.0dip" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@mipmap/menu_device_list" android:layout_marginEnd="25.0dip" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_device_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/app_name" android:maxLines="1" android:layout_weight="1.0" android:fontFamily="sans-serif-medium" android:layout_marginHorizontal="6.0dip" />
+        <ImageView android:id="@id/home_top_help_support" android:layout_width="30.0dip" android:layout_height="40.0dip" android:src="@mipmap/icon_home_help_support" android:layout_marginEnd="5.0dip" android:paddingHorizontal="5.0dip" android:paddingVertical="10.0dip" />
+        <ImageView android:id="@id/home_top_add_device" android:layout_width="30.0dip" android:layout_height="40.0dip" android:src="@mipmap/icon_home_scan" android:paddingHorizontal="5.0dip" android:paddingVertical="10.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center" android:id="@id/ll_header" android:layout_width="fill_parent" android:layout_height="0.0dip">
+            <ImageView android:id="@id/ivLoading" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/custom_loading" />
+        </LinearLayout>
+        <net.bitdynamic.bitdynamicapp.component.RefreshScrollView android:id="@id/view_home_main" android:visibility="visible" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="20.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:layout_gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="160.0dip" android:layout_margin="20.0dip">
+                    <ImageView android:id="@id/iv_home_device" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                </LinearLayout>
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="20.0dip">
+                    <LinearLayout android:orientation="horizontal" android:id="@id/ll_device_power" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginEnd="10.0dip">
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_left_level" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <ImageView android:id="@id/iv_quantity_left" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@mipmap/icon_quantity" />
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                                <TextView android:textSize="10.0sp" android:textColor="@color/home_little_text" android:gravity="center" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="L" android:paddingHorizontal="6.0dip" />
+                                <TextView android:textSize="10.0sp" android:textColor="@color/item_right_text" android:id="@id/tv_left_level" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100%" android:layout_marginStart="4.0dip" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_right_level" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dip">
+                            <ImageView android:id="@id/iv_quantity_right" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@mipmap/icon_quantity" />
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                                <TextView android:textSize="10.0sp" android:textColor="@color/home_little_text" android:gravity="center" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="R" android:paddingHorizontal="6.0dip" />
+                                <TextView android:textSize="10.0sp" android:textColor="@color/item_right_text" android:id="@id/tv_right_level" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100%" android:layout_marginStart="4.0dip" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_case_level" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.0dip">
+                            <ImageView android:id="@id/iv_quantity_case" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@mipmap/icon_quantity" />
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                                <ImageView android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@mipmap/earphone_box" />
+                                <TextView android:textSize="10.0sp" android:textColor="@color/item_right_text" android:id="@id/tv_case_level" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100%" android:layout_marginStart="4.0dip" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_device_linked" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/ll_device_power" android:layout_centerVertical="true">
+                        <View android:background="@drawable/primary_btn_normal" android:layout_width="4.0dip" android:layout_height="4.0dip" android:backgroundTint="@color/device_connected" />
+                        <TextView android:textSize="10.0sp" android:textColor="@color/device_connected" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/device_linked" android:maxLines="1" android:layout_marginStart="4.0dip" />
+                    </LinearLayout>
+                    <TextView android:textSize="12.0sp" android:textColor="@color/text_color_hint" android:id="@id/tv_device_disconnected" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/device_disconnected" android:layout_centerInParent="true" android:layout_marginHorizontal="10.0dip" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/ll_banner_advertising" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginStart="20.0dip">
+                    <ImageView android:id="@id/iv_banner_advertising" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:scaleType="fitXY" android:layout_marginEnd="20.0dip" />
+                    <ImageView android:id="@id/iv_banner_close" android:background="@drawable/round_border_button_bg" android:padding="8.0dip" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/close" android:tint="@color/tab_text_normal" android:layout_marginEnd="12.0dip" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="20.0dip">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/nav_text_normal" android:paddingTop="10.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/ai_translate" android:layout_weight="1.0" android:fontFamily="sans-serif-medium" />
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_more_translate" android:paddingTop="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="10.0dip" android:paddingEnd="12.0dip">
+                            <TextView android:textSize="12.0sp" android:textColor="@color/nav_text_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/more" android:fontFamily="sans-serif-medium" />
+                            <ImageView android:layout_width="4.0dip" android:layout_height="8.0dip" android:src="@mipmap/arrow_right" android:layout_marginStart="8.0dip" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_face_to_face" android:background="?homeTranslateMenuBg" android:padding="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                        <ImageView android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/face_to_face" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dip">
+                            <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/face_to_face" android:maxLines="1" />
+                            <TextView android:textSize="12.0sp" android:textColor="@color/text_color_hint" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/face_to_face_sub" android:maxLines="2" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_simultaneous_interpretation" android:background="?homeTranslateMenuBg" android:padding="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                        <ImageView android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/simultaneous_interpretation" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dip">
+                            <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/simultaneous_interpretation" android:maxLines="1" />
+                            <TextView android:textSize="12.0sp" android:textColor="@color/text_color_hint" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/simultaneous_interpretation_sub" android:maxLines="2" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_call1" android:background="?homeTranslateMenuBg" android:padding="15.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                        <ImageView android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/call" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dip">
+                            <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/call_translate" android:maxLines="1" />
+                            <TextView android:textSize="12.0sp" android:textColor="@color/text_color_hint" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/call_translate_sub" android:maxLines="2" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_live_translation" android:background="?homeTranslateMenuBg" android:padding="15.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                        <ImageView android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/icon_live_translation" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dip">
+                            <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/live_translation" android:maxLines="1" />
+                            <TextView android:textSize="12.0sp" android:textColor="@color/text_color_hint" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/live_translation_desc" android:maxLines="2" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_switch_live_translation" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                            <net.bitdynamic.bitdynamicapp.component.TSwitchView android:id="@id/switch_live_translation" android:layout_width="40.0dip" android:layout_height="20.0dip" android:layout_marginHorizontal="15.0dip" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_call2" android:background="?homeTranslateMenuBg" android:padding="15.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                        <ImageView android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/icon_video_call" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dip">
+                            <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/call_translate2" android:maxLines="1" />
+                            <TextView android:textSize="12.0sp" android:textColor="@color/text_color_hint" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/call_translate_sub2" android:maxLines="2" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_photo_translation" android:background="?homeTranslateMenuBg" android:padding="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                        <ImageView android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/photo_translation" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dip">
+                            <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/photo_translation" android:maxLines="1" />
+                            <TextView android:textSize="12.0sp" android:textColor="@color/text_color_hint" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/photo_translation_sub" android:maxLines="2" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_cross_app_translation" android:background="?homeTranslateMenuBg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                        <ImageView android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/icon_cross_translate" android:layout_marginStart="15.0dip" android:layout_marginVertical="15.0dip" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dip">
+                            <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/cross_translation" android:maxLines="1" />
+                            <TextView android:textSize="12.0sp" android:textColor="@color/text_color_hint" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/cross_translation_desc" android:maxLines="2" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_switch_cross_app" android:layout_width="wrap_content" android:layout_height="fill_parent">
+                            <net.bitdynamic.bitdynamicapp.component.TSwitchView android:id="@id/switch_cross_app" android:layout_width="40.0dip" android:layout_height="20.0dip" android:layout_marginHorizontal="15.0dip" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <TextView android:textSize="12.0sp" android:textColor="@color/nav_text_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/ai_assistant" android:fontFamily="sans-serif-medium" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_meeting" android:background="?homeTranslateMenuBg" android:padding="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginVertical="10.0dip">
+                        <ImageView android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/icon_meeting_assistant" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dip">
+                            <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/meeting_assistant" android:maxLines="1" />
+                            <TextView android:textSize="12.0sp" android:textColor="@color/text_color_hint" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/meeting_assistant_detail" android:maxLines="2" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:id="@id/ll_earphone_control" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginVertical="10.0dip">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/nav_text_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="@string/more" android:fontFamily="sans-serif-medium" />
+                        <LinearLayout android:orientation="vertical" android:background="@drawable/login_edit_background" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="10.0dip" android:paddingVertical="12.0dip">
+                                <ImageView android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/icon_earphone_name" />
+                                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="10.0dip">
+                                    <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/earphone_name" android:fontFamily="sans-serif" />
+                                    <TextView android:textSize="11.0sp" android:textColor="@color/text_color_hint" android:id="@id/tv_item_device_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                                </LinearLayout>
+                                <ImageView android:layout_width="4.0dip" android:layout_height="8.0dip" android:src="@android:color/transparent" android:layout_marginEnd="4.0dip" />
+                            </LinearLayout>
+                            <View android:background="@color/personal_divider" android:layout_width="fill_parent" android:layout_height="0.30000007dip" android:layout_marginStart="26.0dip" />
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_earphone_effect" android:background="@drawable/list_item_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="10.0dip" android:paddingVertical="12.0dip">
+                                <ImageView android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/icon_earphone_effect" />
+                                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="10.0dip">
+                                    <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/earphone_effect" android:fontFamily="sans-serif" />
+                                    <TextView android:textSize="11.0sp" android:textColor="@color/item_right_text" android:id="@id/tv_item_effect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/effect_default" />
+                                </LinearLayout>
+                                <ImageView android:layout_width="4.0dip" android:layout_height="8.0dip" android:src="@mipmap/arrow_right" android:layout_marginEnd="4.0dip" />
+                            </LinearLayout>
+                            <View android:background="@color/personal_divider" android:layout_width="fill_parent" android:layout_height="0.30000007dip" android:layout_marginStart="26.0dip" />
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_earphone_touch" android:background="@drawable/list_item_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="10.0dip" android:paddingVertical="12.0dip">
+                                <ImageView android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/icon_earphone_touch" />
+                                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="10.0dip">
+                                    <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/earphone_touch" android:fontFamily="sans-serif" />
+                                    <TextView android:textSize="11.0sp" android:textColor="@color/item_right_text" android:ellipsize="end" android:id="@id/tv_item_touch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/earphone_touch_desc" android:maxLines="1" />
+                                </LinearLayout>
+                                <ImageView android:layout_width="4.0dip" android:layout_height="8.0dip" android:src="@mipmap/arrow_right" android:layout_marginEnd="4.0dip" />
+                            </LinearLayout>
+                            <View android:background="@color/personal_divider" android:layout_width="fill_parent" android:layout_height="0.30000007dip" android:layout_marginStart="26.0dip" />
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="10.0dip" android:paddingVertical="12.0dip">
+                                <ImageView android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/game_mode" />
+                                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="10.0dip">
+                                    <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/game_mode" android:fontFamily="sans-serif" />
+                                    <TextView android:textSize="11.0sp" android:textColor="@color/item_right_text" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/earphone_mode_desc" android:maxLines="1" />
+                                </LinearLayout>
+                                <net.bitdynamic.bitdynamicapp.component.TSwitchView android:id="@id/sv_work_mode" android:layout_width="40.0dip" android:layout_height="22.0dip" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_location" android:background="@drawable/item_device_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="10.0dip" android:paddingHorizontal="10.0dip" android:paddingVertical="12.0dip">
+                        <ImageView android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/icon_earphone_location" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="10.0dip">
+                            <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/earphone_location" android:fontFamily="sans-serif" />
+                            <TextView android:textSize="11.0sp" android:textColor="@color/item_right_text" android:ellipsize="end" android:id="@id/tv_location_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" />
+                        </LinearLayout>
+                        <ImageView android:id="@id/iv_location_right" android:layout_width="4.0dip" android:layout_height="8.0dip" android:src="@mipmap/arrow_right" android:layout_marginEnd="4.0dip" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </net.bitdynamic.bitdynamicapp.component.RefreshScrollView>
+    </LinearLayout>
+</LinearLayout>

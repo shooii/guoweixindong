@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_loading" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/custom_loading" android:animation="@anim/custom_loading_rotate" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_dialog_close" android:padding="13.0dip" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginTop="38.0dip" android:layout_marginBottom="30.0dip" android:src="@mipmap/close" android:tint="@color/login_text_color" />
+</LinearLayout>

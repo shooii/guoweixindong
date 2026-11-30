@@ -1,0 +1,140 @@
+package com.huawei.secure.android.common.ssl;
+
+import com.huawei.secure.android.common.ssl.util.e;
+import io.netty.handler.ssl.Ciphers;
+import java.security.NoSuchAlgorithmException;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+import java.util.Locale;
+import javax.net.ssl.SSLContext;
+import javax.net.ssl.SSLSocket;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes4.dex */
+public abstract class SSLUtil {
+    private static final String a = "SSLUtil";
+    private static final String b = "TLSv1.3";
+    private static final String c = "TLSv1.2";
+    private static final String d = "TLS";
+    private static final String e = "TLSv1";
+    private static final String[] f = {Ciphers.TLS_DHE_DSS_WITH_AES_128_CBC_SHA, Ciphers.TLS_DHE_RSA_WITH_AES_128_CBC_SHA, Ciphers.TLS_DHE_DSS_WITH_AES_256_CBC_SHA, Ciphers.TLS_DHE_RSA_WITH_AES_256_CBC_SHA, Ciphers.TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA, Ciphers.TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA, Ciphers.TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA, Ciphers.TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA};
+    private static final String[] g = {Ciphers.TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256, Ciphers.TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384, Ciphers.TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, Ciphers.TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, Ciphers.TLS_DHE_RSA_WITH_AES_128_GCM_SHA256, Ciphers.TLS_DHE_RSA_WITH_AES_256_GCM_SHA384, Ciphers.TLS_DHE_DSS_WITH_AES_128_GCM_SHA256, Ciphers.TLS_DHE_DSS_WITH_AES_256_GCM_SHA384};
+    private static final String[] h = {"TLS_RSA", "CBC", "TEA", "SHA0", "MD2", "MD4", "RIPEMD", "NULL", "RC4", "DES", "DESX", "DES40", "RC2", "MD5", "ANON", "TLS_EMPTY_RENEGOTIATION_INFO_SCSV"};
+
+    public static String[] getEnabledCipherSuites(SSLSocket sSLSocket) {
+        return sSLSocket.getEnabledCipherSuites();
+    }
+
+    public static String[] getEnabledProtocols(SSLSocket sSLSocket) {
+        return sSLSocket.getEnabledProtocols();
+    }
+
+    public static void printTLSAndCipher(SSLSocket sSLSocket) {
+        for (String str : sSLSocket.getEnabledProtocols()) {
+            e.c(a, "new enable protocols is : " + str);
+        }
+        for (String str2 : sSLSocket.getEnabledCipherSuites()) {
+            e.c(a, "new cipher suites is : " + str2);
+        }
+    }
+
+    public static boolean setBlackListCipherSuites(SSLSocket sSLSocket, String[] strArr) {
+        if (sSLSocket == null) {
+            return false;
+        }
+        String[] enabledCipherSuites = sSLSocket.getEnabledCipherSuites();
+        ArrayList arrayList = new ArrayList();
+        for (String str : enabledCipherSuites) {
+            String upperCase = str.toUpperCase(Locale.ENGLISH);
+            int length = strArr.length;
+            int i = 0;
+            while (true) {
+                if (i >= length) {
+                    arrayList.add(str);
+                    break;
+                }
+                if (upperCase.contains(strArr[i].toUpperCase(Locale.ENGLISH))) {
+                    break;
+                }
+                i++;
+            }
+        }
+        if (arrayList.isEmpty()) {
+            return false;
+        }
+        sSLSocket.setEnabledCipherSuites((String[]) arrayList.toArray(new String[arrayList.size()]));
+        return true;
+    }
+
+    public static void setEnableSafeCipherSuites(SSLSocket sSLSocket) {
+        if (sSLSocket == null || setWhiteListCipherSuites(sSLSocket)) {
+            return;
+        }
+        setBlackListCipherSuites(sSLSocket);
+    }
+
+    public static boolean setEnabledProtocols(SSLSocket sSLSocket, String[] strArr) {
+        if (sSLSocket != null && strArr != null) {
+            try {
+                sSLSocket.setEnabledProtocols(strArr);
+                return true;
+            } catch (Exception e2) {
+                e.b(a, "setEnabledProtocols: exception : " + e2.getMessage());
+            }
+        }
+        return false;
+    }
+
+    public static SSLContext setSSLContext() throws NoSuchAlgorithmException {
+        return SSLContext.getInstance("TLSv1.3");
+    }
+
+    public static void setSSLSocketOptions(SSLSocket sSLSocket) {
+        if (sSLSocket == null) {
+            return;
+        }
+        setEnabledProtocols(sSLSocket);
+        setEnableSafeCipherSuites(sSLSocket);
+    }
+
+    public static boolean setWhiteListCipherSuites(SSLSocket sSLSocket, String[] strArr) {
+        if (sSLSocket == null) {
+            return false;
+        }
+        String[] enabledCipherSuites = sSLSocket.getEnabledCipherSuites();
+        ArrayList arrayList = new ArrayList();
+        List listAsList = Arrays.asList(strArr);
+        for (String str : enabledCipherSuites) {
+            if (listAsList.contains(str.toUpperCase(Locale.ENGLISH))) {
+                arrayList.add(str);
+            }
+        }
+        if (arrayList.isEmpty()) {
+            return false;
+        }
+        sSLSocket.setEnabledCipherSuites((String[]) arrayList.toArray(new String[arrayList.size()]));
+        return true;
+    }
+
+    public static void setEnabledProtocols(SSLSocket sSLSocket) {
+        if (sSLSocket == null) {
+            return;
+        }
+        sSLSocket.setEnabledProtocols(new String[]{"TLSv1.3", "TLSv1.2"});
+    }
+
+    public static boolean setWhiteListCipherSuites(SSLSocket sSLSocket) {
+        if (sSLSocket == null) {
+            return false;
+        }
+        return setWhiteListCipherSuites(sSLSocket, g);
+    }
+
+    public static boolean setBlackListCipherSuites(SSLSocket sSLSocket) {
+        if (sSLSocket == null) {
+            return false;
+        }
+        return setBlackListCipherSuites(sSLSocket, h);
+    }
+}

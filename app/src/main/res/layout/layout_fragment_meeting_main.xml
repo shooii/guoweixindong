@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/primary_background" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:id="@id/tv_meeting_content" android:background="@drawable/ai_item_bg" android:padding="12.0dip" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginVertical="20.0dip" />
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_bottom_layout" android:background="@drawable/grid_normal_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_play_state" android:layout_width="47.5dip" android:layout_height="32.0dip" android:src="@mipmap/dialogue_stop" android:paddingStart="5.5dip" android:paddingEnd="10.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="9.0dip" android:paddingVertical="10.0dip">
+            <net.bitdynamic.bitdynamicapp.component.AudioWaveProgressBar android:id="@id/progress_bar_record" android:layout_width="fill_parent" android:layout_height="30.0dip" />
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textColor="@color/nav_text_normal" android:id="@id/tv_play_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:fontFamily="sans-serif" android:layout_marginStart="15.0dip" android:layout_marginEnd="12.0dip" />
+    </LinearLayout>
+</LinearLayout>

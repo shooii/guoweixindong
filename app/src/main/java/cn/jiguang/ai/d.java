@@ -1,0 +1,49 @@
+package cn.jiguang.ai;
+
+import android.util.SparseArray;
+import cn.jiguang.w.f;
+import com.amap.api.services.core.AMapException;
+import defpackage.s20;
+
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes.dex */
+public class d {
+    private static final SparseArray<String> a;
+
+    static {
+        SparseArray<String> sparseArray = new SparseArray<>();
+        a = sparseArray;
+        sparseArray.put(0, "OK");
+        sparseArray.put(-1001, "Exceed buffer size. Please contact support.");
+        sparseArray.put(-1000, "Connection failed. Please check your connection and retry later!");
+        sparseArray.put(-998, "Sending failed or timeout. Please Retry later!");
+        sparseArray.put(-997, "Receiving failed or timeout. Please Retry later!");
+        sparseArray.put(-996, "Connection is closed. Please Retry later!");
+        sparseArray.put(-994, "Response timeout. Please Retry later!");
+        sparseArray.put(-993, "Invalid socket. Please Retry later!");
+        sparseArray.put(11, "Failed to register!");
+        sparseArray.put(AMapException.CODE_AMAP_ACCESS_TOO_FREQUENT, "Your appKey and android package name are not matched. Please double check them according to Application you created on Portal.");
+        sparseArray.put(AMapException.CODE_AMAP_INVALID_USER_IP, "You android package name is not exist, Please register your pacakge name in Portal.");
+        sparseArray.put(AMapException.CODE_AMAP_INVALID_USER_DOMAIN, "Invalid Imei, Register again.");
+        sparseArray.put(AMapException.CODE_AMAP_INVALID_USER_SCODE, "Invalid appKey, Please get your Appkey from JIGUANG web console!");
+        sparseArray.put(AMapException.CODE_AMAP_USERKEY_PLAT_NOMATCH, "Your appKey is related to a non-Android App.Please use your Android App's appKey, or add an Android app for this appKey.");
+        sparseArray.put(10000, "Receiver data parse error");
+        sparseArray.put(102, "102 - Incorrect password");
+        sparseArray.put(108, "108 - Incorrect uid");
+        sparseArray.put(1012, "Server reject this connection, will clear cache and restart connect.");
+        sparseArray.put(1000, "Context is null");
+        sparseArray.put(1001, "The permission should be defined - " + cn.jiguang.a.a.a);
+        sparseArray.put(1002, "The permissoin is required - android.permission.INTERNET and android.permission.ACCESS_NETWORK_STATE");
+        sparseArray.put(10001, "JCore appKey - not defined in manifest");
+        sparseArray.put(s20.CAMERA_CHARACTERISTICS_CREATION_ERROR, "Appkey not same with meta appkey");
+        sparseArray.put(10003, "Appkey is empty");
+    }
+
+    public static String a(int i) {
+        SparseArray<String> sparseArray = a;
+        if (sparseArray.get(i) != null) {
+            return sparseArray.get(i);
+        }
+        f.c("StatusCode", "Unknown error code - " + i);
+        return null;
+    }
+}

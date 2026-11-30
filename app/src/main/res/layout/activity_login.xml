@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?homeBackground" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_gravity="start" android:layout_width="wrap_content" android:layout_height="50.0dip" android:layout_marginTop="120.0dip" android:layout_marginBottom="30.0dip" android:src="?loginLogo" android:layout_marginHorizontal="20.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/faq_item_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="15.0dip">
+                    <ImageView android:id="@id/iv_icon_account" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/account" android:layout_marginStart="12.0dip" android:layout_marginEnd="8.5dip" android:layout_marginVertical="12.0dip" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:id="@id/tv_phone_prefix" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+86" android:fontFamily="sans-serif" android:layout_marginEnd="4.0dip" />
+                    <EditText android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:textColorHint="@color/text_color_hint" android:id="@id/et_account" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/input_email" android:fontFamily="sans-serif" android:layout_marginEnd="8.5dip" android:paddingVertical="12.0dip" android:useLocalePreferredLineHeightForMinimum="false" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/faq_item_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginHorizontal="15.0dip">
+                    <ImageView android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/password" android:layout_marginStart="12.0dip" android:layout_marginVertical="12.0dip" />
+                    <EditText android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:textColorHint="@color/text_color_hint" android:id="@id/et_verify_code" android:background="@android:color/transparent" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="@string/input_verify_code" android:layout_weight="1.0" android:inputType="number" android:fontFamily="sans-serif" android:layout_marginHorizontal="8.5dip" android:paddingVertical="12.0dip" android:useLocalePreferredLineHeightForMinimum="false" />
+                    <View android:background="#ff999999" android:layout_width="1.0dip" android:layout_height="10.0dip" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:id="@id/send_verify_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/send_verify_code" android:fontFamily="sans-serif-medium" android:paddingHorizontal="12.0dip" android:paddingVertical="12.0dip" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginHorizontal="15.0dip">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_remember" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <net.bitdynamic.bitdynamicapp.component.CustomSwitch android:id="@id/custom_switch" android:layout_width="24.0dip" android:layout_height="10.0dip" app:switch_color="@color/switch_bg_normal" app:switch_state="true" app:thumb_color="@color/primary_color" app:uncheck_thumb_color="@color/text_color_hint" />
+                        <TextView android:textSize="10.0sp" android:textColor="@color/text_color_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/remember_me" android:fontFamily="sans-serif" android:layout_marginStart="10.0dip" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="10.0sp" android:textColor="@color/primary_color" android:id="@id/tv_cannot_recv_verify_code" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cannot_recv_verify_code" android:fontFamily="sans-serif" android:textFontWeight="600" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:layout_marginBottom="100.0dip" android:layout_marginHorizontal="15.0dip">
+                <TextView android:textSize="16.0sp" android:textColor="@color/login_text_color" android:gravity="center" android:id="@id/login_btn" android:background="@drawable/button_package_bug_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:text="@string/login" android:fontFamily="sans-serif-medium" android:paddingVertical="12.5dip" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/text_color_hint" android:gravity="center" android:id="@id/tv_change_account_mode" android:background="@drawable/login_plain_btn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/login_by_phone" android:fontFamily="sans-serif-medium" android:paddingVertical="12.5dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:paddingHorizontal="20.0dip">
+                <ImageView android:id="@id/iv_login_agree" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@mipmap/checkbox_checked" android:layout_marginHorizontal="5.0dip" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/text_color_hint" android:id="@id/tv_user_agreement" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

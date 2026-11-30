@@ -1,0 +1,39 @@
+package androidx.recyclerview.widget;
+
+import android.view.View;
+import android.view.ViewGroup$MarginLayoutParams;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes.dex */
+public class RecyclerView$p$b implements p$b {
+    public final /* synthetic */ RecyclerView$p a;
+
+    public RecyclerView$p$b(RecyclerView$p recyclerView$p) {
+        this.a = recyclerView$p;
+    }
+
+    @Override // androidx.recyclerview.widget.p$b
+    public View a(int i) {
+        return this.a.I(i);
+    }
+
+    @Override // androidx.recyclerview.widget.p$b
+    public int b(View view) {
+        return this.a.U(view) - ((ViewGroup$MarginLayoutParams) ((RecyclerView$q) view.getLayoutParams())).topMargin;
+    }
+
+    @Override // androidx.recyclerview.widget.p$b
+    public int c() {
+        return this.a.g0();
+    }
+
+    @Override // androidx.recyclerview.widget.p$b
+    public int d() {
+        return this.a.W() - this.a.d0();
+    }
+
+    @Override // androidx.recyclerview.widget.p$b
+    public int e(View view) {
+        return this.a.O(view) + ((ViewGroup$MarginLayoutParams) ((RecyclerView$q) view.getLayoutParams())).bottomMargin;
+    }
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/primary_background" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="10.0dip">
+        <ImageView android:id="@id/iv_back" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@mipmap/back" android:layout_centerVertical="true" android:layout_marginStart="20.0dip" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/edit_device_name" android:layout_centerInParent="true" android:fontFamily="sans-serif-black" android:layout_marginStart="10.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/nav_text_checked" android:id="@id/tv_save" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/save" android:layout_centerVertical="true" android:fontFamily="sans-serif-black" android:layout_marginEnd="20.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <EditText android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:textColorHint="@color/text_color_hint" android:id="@id/edit_name" android:background="@drawable/grid_normal_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:hint="@string/input_hit" android:inputType="text" android:layout_marginHorizontal="30.0dip" android:paddingHorizontal="15.0dip" android:paddingVertical="10.0dip" />
+    <net.bitdynamic.bitdynamicapp.component.SoundWaveView android:id="@id/waveform_view" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginTop="16.0dip" android:layout_centerInParent="true" android:layout_marginHorizontal="50.0dip" />
+</LinearLayout>

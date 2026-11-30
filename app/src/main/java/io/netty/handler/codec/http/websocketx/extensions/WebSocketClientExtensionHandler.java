@@ -1,0 +1,81 @@
+package io.netty.handler.codec.http.websocketx.extensions;
+
+import io.netty.channel.ChannelDuplexHandler;
+import io.netty.channel.ChannelHandlerContext;
+import io.netty.channel.ChannelPromise;
+import io.netty.handler.codec.CodecException;
+import io.netty.handler.codec.http.HttpHeaderNames;
+import io.netty.handler.codec.http.HttpRequest;
+import io.netty.handler.codec.http.HttpResponse;
+import io.netty.util.internal.ObjectUtil;
+import io.netty.util.internal.StringUtil;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes4.dex */
+public class WebSocketClientExtensionHandler extends ChannelDuplexHandler {
+    private final List<WebSocketClientExtensionHandshaker> extensionHandshakers;
+
+    public WebSocketClientExtensionHandler(WebSocketClientExtensionHandshaker... webSocketClientExtensionHandshakerArr) {
+        this.extensionHandshakers = Arrays.asList(ObjectUtil.checkNonEmpty(webSocketClientExtensionHandshakerArr, "extensionHandshakers"));
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public void channelRead(ChannelHandlerContext channelHandlerContext, Object obj) throws Exception {
+        if (obj instanceof HttpResponse) {
+            HttpResponse httpResponse = (HttpResponse) obj;
+            if (WebSocketExtensionUtil.isWebsocketUpgrade(httpResponse.headers())) {
+                String asString = httpResponse.headers().getAsString(HttpHeaderNames.SEC_WEBSOCKET_EXTENSIONS);
+                if (asString != null) {
+                    List<WebSocketExtensionData> listExtractExtensions = WebSocketExtensionUtil.extractExtensions(asString);
+                    ArrayList arrayList = new ArrayList(listExtractExtensions.size());
+                    int i = 0;
+                    int iRsv = 0;
+                    for (WebSocketExtensionData webSocketExtensionData : listExtractExtensions) {
+                        Iterator<WebSocketClientExtensionHandshaker> it = this.extensionHandshakers.iterator();
+                        WebSocketClientExtension webSocketClientExtensionHandshakeExtension = null;
+                        while (webSocketClientExtensionHandshakeExtension == null && it.hasNext()) {
+                            webSocketClientExtensionHandshakeExtension = it.next().handshakeExtension(webSocketExtensionData);
+                        }
+                        if (webSocketClientExtensionHandshakeExtension == null || (webSocketClientExtensionHandshakeExtension.rsv() & iRsv) != 0) {
+                            throw new CodecException("invalid WebSocket Extension handshake for \"" + asString + StringUtil.DOUBLE_QUOTE);
+                        }
+                        iRsv |= webSocketClientExtensionHandshakeExtension.rsv();
+                        arrayList.add(webSocketClientExtensionHandshakeExtension);
+                    }
+                    int size = arrayList.size();
+                    while (i < size) {
+                        Object obj2 = arrayList.get(i);
+                        i++;
+                        WebSocketClientExtension webSocketClientExtension = (WebSocketClientExtension) obj2;
+                        WebSocketExtensionDecoder webSocketExtensionDecoderNewExtensionDecoder = webSocketClientExtension.newExtensionDecoder();
+                        WebSocketExtensionEncoder webSocketExtensionEncoderNewExtensionEncoder = webSocketClientExtension.newExtensionEncoder();
+                        channelHandlerContext.pipeline().addAfter(channelHandlerContext.name(), webSocketExtensionDecoderNewExtensionDecoder.getClass().getName(), webSocketExtensionDecoderNewExtensionDecoder);
+                        channelHandlerContext.pipeline().addAfter(channelHandlerContext.name(), webSocketExtensionEncoderNewExtensionEncoder.getClass().getName(), webSocketExtensionEncoderNewExtensionEncoder);
+                    }
+                }
+                channelHandlerContext.pipeline().remove(channelHandlerContext.name());
+            }
+        }
+        super/*io.netty.channel.ChannelInboundHandlerAdapter*/.channelRead(channelHandlerContext, obj);
+    }
+
+    public void write(ChannelHandlerContext channelHandlerContext, Object obj, ChannelPromise channelPromise) throws Exception {
+        if (obj instanceof HttpRequest) {
+            HttpRequest httpRequest = (HttpRequest) obj;
+            if (WebSocketExtensionUtil.isWebsocketUpgrade(httpRequest.headers())) {
+                String asString = httpRequest.headers().getAsString(HttpHeaderNames.SEC_WEBSOCKET_EXTENSIONS);
+                ArrayList arrayList = new ArrayList(this.extensionHandshakers.size());
+                Iterator<WebSocketClientExtensionHandshaker> it = this.extensionHandshakers.iterator();
+                while (it.hasNext()) {
+                    arrayList.add(it.next().newRequestData());
+                }
+                httpRequest.headers().set(HttpHeaderNames.SEC_WEBSOCKET_EXTENSIONS, WebSocketExtensionUtil.computeMergeExtensionsHeaderValue(asString, arrayList));
+            }
+        }
+        super.write(channelHandlerContext, obj, channelPromise);
+    }
+}

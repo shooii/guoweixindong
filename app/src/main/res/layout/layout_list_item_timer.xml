@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="@color/login_text_color" android:id="@id/item_timer_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/text_color_hint" android:id="@id/item_timer_countdown" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <ImageView android:id="@id/item_timer_checked" android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@mipmap/checkbox_checked" />
+</LinearLayout>

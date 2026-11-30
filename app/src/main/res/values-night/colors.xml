@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="add_device_tips">#ff999999</color>
+    <color name="ai_chat_input_text">#ffffffff</color>
+    <color name="ai_chat_user_bg">#ffffffff</color>
+    <color name="ai_chat_user_text">#ff333333</color>
+    <color name="ai_item_bg">#ff1c1c1d</color>
+    <color name="bottom_dialog_bg">#99000000</color>
+    <color name="effect_grid_end">#9906b7c1</color>
+    <color name="effect_grid_start">#0006b7c1</color>
+    <color name="im_datetime">#ff777777</color>
+    <color name="interpretation_translate_bg">#ff2a2a2a</color>
+    <color name="map_bottom_bg">#d0000000</color>
+    <color name="map_bottom_item_bg">#ff1c1c1d</color>
+    <color name="nav_text_normal">#ff999999</color>
+    <color name="personal_divider">#ff333333</color>
+    <color name="personal_layout_bg">#ff1c1c1d</color>
+    <color name="plain_pressed_color">#99333333</color>
+    <color name="popup_menu_border">#20f7f7f7</color>
+    <color name="primary_background">#ff000000</color>
+    <color name="primary_text_color">#ffffffff</color>
+    <color name="save_color">#ff4fe9f1</color>
+    <color name="second_text_color">#ffffffff</color>
+    <color name="setting_item_sub">#ffcccccc</color>
+    <color name="switch_bg_normal">#ff999999</color>
+    <color name="tab_text_main_selected">#ffffffff</color>
+    <color name="tab_text_normal">#ff999999</color>
+    <color name="tab_text_selected_bg">#fff7f7f7</color>
+    <color name="waveform_normal">#ff444444</color>
+    <color name="emui_color_gray_1">#ff262626</color>
+    <color name="emui_color_gray_10">#ffe6e6e6</color>
+    <color name="emui_color_gray_7">#ff808080</color>
+</resources>

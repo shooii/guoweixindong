@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/item_dialogue_left_icon" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="6.0dip" android:src="@mipmap/logo" android:layout_marginEnd="10.0dip" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/item_dialogue_content" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <View android:id="@id/item_dialogue_expand" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:id="@id/item_dialogue_message" android:background="@drawable/dialogue_left_bg" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textIsSelectable="true" android:layout_marginVertical="6.0dip" />
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:id="@id/item_dialogue_message1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="6.0dip" android:fontFamily="sans-serif" android:layout_marginVertical="3.0dip" />
+    <ImageView android:id="@id/item_dialogue_right_icon" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="6.0dip" android:src="@mipmap/ai_user" android:layout_marginStart="10.0dip" />
+</LinearLayout>

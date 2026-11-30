@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/primary_background" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_back" android:layout_width="55.0dip" android:layout_height="40.0dip" android:src="@mipmap/back" android:layout_centerVertical="true" android:paddingHorizontal="20.0dip" android:paddingVertical="12.5dip" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:id="@id/tv_top_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/meeting_assistant" android:layout_centerInParent="true" android:fontFamily="sans-serif-medium" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/meeting_list" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:layout_marginHorizontal="20.0dip" />
+    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_start_record" android:padding="10.0dip" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="10.0dip">
+        <ImageView android:layout_width="60.0dip" android:layout_height="60.0dip" android:src="@mipmap/voice_call" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="46.0dip" android:text="@string/start_record" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_recording" android:background="@drawable/base_bottom_layout_bg" android:padding="10.0dip" android:paddingBottom="10.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+        <TextView android:textSize="11.0sp" android:textColor="@color/nav_text_normal" android:id="@id/tv_current_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="2025年01月21日 14:00" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/primary_text_color" android:id="@id/tv_record_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="00:03:23" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginHorizontal="50.0dip">
+            <ImageView android:layout_width="fill_parent" android:layout_height="1.0dip" android:src="@mipmap/recording_bg" android:layout_centerInParent="true" android:layout_marginHorizontal="10.0dip" />
+            <net.bitdynamic.bitdynamicapp.component.SoundWaveView android:id="@id/sound_wave_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </RelativeLayout>
+        <ImageView android:id="@id/iv_record_state" android:padding="10.0dip" android:layout_width="70.0dip" android:layout_height="70.0dip" android:src="@mipmap/record_pause2" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:id="@id/tv_record_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pause" android:layout_centerInParent="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_end" android:id="@id/tv_record_end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/end" android:layout_alignParentEnd="true" android:paddingHorizontal="10.0dip" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

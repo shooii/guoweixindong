@@ -1,0 +1,59 @@
+package com.umeng.analytics.pro;
+
+import com.huawei.hms.android.SystemUtils;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes3.dex */
+public enum cb {
+    UnKnownCode(5000),
+    Timeout(5001),
+    NetworkUnavailable(5002),
+    SSLException(5003),
+    IOException(5004),
+    UnKnownHostException(5005),
+    HttpError(5006),
+    EmptyResponse(5007),
+    ErrorResponse(5008),
+    ErrorMakeRequestBody(5009);
+
+    private final int k;
+
+    cb(int i) {
+        this.k = i;
+    }
+
+    private String b() {
+        return "错误码：" + this.k + " 错误信息：";
+    }
+
+    public String a() {
+        if (this == UnKnownCode) {
+            return b() + "--未知错误--";
+        }
+        if (this == Timeout) {
+            return b() + "--连接超时--";
+        }
+        if (this == NetworkUnavailable) {
+            return b() + "--网络不可用--";
+        }
+        if (this == SSLException) {
+            return b() + "--SSL证书认证失败--";
+        }
+        if (this == IOException) {
+            return b() + "--IO异常--";
+        }
+        if (this == HttpError) {
+            return b() + "--服务端返回HTTP错误--";
+        }
+        if (this == EmptyResponse) {
+            return b() + "--服务端返回数据为空--";
+        }
+        if (this == ErrorResponse) {
+            return b() + "--服务端返回错误数据--";
+        }
+        if (this != ErrorMakeRequestBody) {
+            return SystemUtils.UNKNOWN;
+        }
+        return b() + "--请求报文构建错误--";
+    }
+}

@@ -1,0 +1,28 @@
+package com.tencent.liteav.videobase.videobase;
+
+import com.tencent.liteav.TXLiteAVCode;
+import java.util.HashMap;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes3.dex */
+public class c$2 extends HashMap<c$c, Integer> {
+    public c$2() {
+        put(c$c.WARNING_VIDEO_ENCODE_EGL_CORE_CREATE_FAILED, 1103);
+        put(c$c.WARNING_VIDEO_ENCODE_START_FAILED_INSUFFICIENT_RESOURCE, 1103);
+        put(c$c.WARNING_VIDEO_ENCODE_START_FAILED, 1103);
+        put(c$c.WARNING_VIDEO_ENCODE_SWAP_BUFFER, 1103);
+        put(c$c.WARNING_VIDEO_RENDER_EGL_CORE_CREATE_FAILED, 2110);
+        put(c$c.WARNING_VIDEO_RENDER_EGL_CORE_DESTROY_FAILED, 2110);
+        put(c$c.WARNING_VIDEO_RENDER_SWAP_BUFFER, 2110);
+        put(c$c.WARNING_VIDEO_DECODE_EGL_CORE_CREATE_FAILED, 2106);
+        put(c$c.WARNING_VIDEO_DECODE_START_FAILED_ILLEGAL_ARGUMENT, 2106);
+        put(c$c.WARNING_VIDEO_DECODE_START_FAILED_ILLEGAL_STATE, 2106);
+        put(c$c.WARNING_VIDEO_DECODE_START_FAILED_INSUFFICIENT_RESOURCE, 2106);
+        put(c$c.WARNING_VIDEO_DECODE_START_FAILED_OUT_OF_MEMORY, 2106);
+        put(c$c.WARNING_VIDEO_DECODE_START_FAILED, 2106);
+        put(c$c.WARNING_VIDEO_DECODE_RESTART_WHEN_DECODE_ERROR, 2101);
+        put(c$c.WARNING_VIDEO_DECODE_ERROR_NOT_SUPPORT_PIXEL_FORMAT_TYPE, 2101);
+        put(c$c.WARNING_VIDEO_DECODE_FATAL_ERROR, 2101);
+        put(c$c.WARNING_OUT_OF_MEMORY, Integer.valueOf(TXLiteAVCode.WARNING_OUT_OF_MEMORY));
+    }
+}

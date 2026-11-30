@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <HorizontalScrollView android:background="@drawable/login_edit_background" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingEnd="5.0dip" android:layout_marginHorizontal="20.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TableLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16.0dip" android:layout_marginVertical="20.0dip">
+                <TableRow>
+                    <TextView android:textSize="12.0sp" android:textColor="@color/text_color_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/benefits_period" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/primary_text_color" android:id="@id/tv_benefits_period" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_marginStart="16.0dip" />
+                </TableRow>
+                <TableRow android:layout_marginTop="10.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/text_color_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/valid_date" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/primary_text_color" android:id="@id/tv_valid_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_marginStart="16.0dip" />
+                </TableRow>
+            </TableLayout>
+        </LinearLayout>
+    </HorizontalScrollView>
+    <ImageView android:layout_gravity="right" android:layout_width="24.0dip" android:layout_height="6.0dip" android:src="@drawable/triangle_down" android:layout_marginEnd="36.0dip" android:paddingHorizontal="4.0dip" />
+</LinearLayout>

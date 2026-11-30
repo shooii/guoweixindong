@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?homeBackground" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_back" android:layout_width="55.0dip" android:layout_height="40.0dip" android:src="@mipmap/back" android:layout_centerVertical="true" android:paddingHorizontal="20.0dip" android:paddingVertical="12.5dip" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:id="@id/tv_ai_chat_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DeepSeek" android:layout_centerInParent="true" android:fontFamily="sans-serif" />
+        <ImageView android:id="@id/iv_voice_chat" android:layout_width="55.0dip" android:layout_height="40.0dip" android:src="@mipmap/icon_ring" android:tint="@color/text_color_hint" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:paddingHorizontal="20.0dip" android:paddingVertical="12.5dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/primary_color" android:id="@id/tv_complete" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/done" android:layout_centerVertical="true" android:fontFamily="sans-serif-medium" android:layout_alignParentEnd="true" android:paddingHorizontal="20.0dip" android:paddingVertical="10.0dip" />
+    </RelativeLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/dialogue_scroll_view" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="15.0dip" android:layout_weight="1.0" android:layout_marginHorizontal="15.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/dialogue_list" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:nestedScrollingEnabled="false" />
+            <View android:id="@id/view_bottom" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_bottom_delete" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="15.0dip" android:layout_marginHorizontal="22.5dip">
+        <LinearLayout android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="16.0sp" android:textColor="@color/color_end" android:id="@id/tv_bottom_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/delete" android:paddingHorizontal="20.0dip" android:paddingVertical="10.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="end" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="16.0sp" android:textColor="@color/primary_color" android:id="@id/tv_bottom_select_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_all" android:paddingHorizontal="20.0dip" android:paddingVertical="10.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_bottom_input" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginHorizontal="20.0dip">
+        <ImageView android:id="@id/iv_change_mode" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/audio" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_text_input" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_edit_message" android:background="@drawable/round_radius_white_bg" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="13.5dip" android:paddingHorizontal="17.5dip">
+                <EditText android:textSize="14.0sp" android:textColor="@color/ai_chat_input_text" android:textColorHint="@color/text_color_hint" android:id="@id/edit_message" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/input_hit" android:inputType="text" android:paddingVertical="7.5dip" android:useLocalePreferredLineHeightForMinimum="false" />
+            </LinearLayout>
+            <ImageView android:id="@id/iv_send_message" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/send_message" android:paddingVertical="2.0dip" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_voice_input" android:background="@drawable/grid_normal_bg" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="13.5dip" android:backgroundTint="?aiChatVoiceInputBg">
+            <TextView android:textSize="16.0sp" android:textColor="@color/login_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hold_to_talk" android:paddingVertical="6.5dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="10.0sp" android:textColor="@color/text_color_hint" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="20.0dip" android:text="@string/ai_content_tip" android:fontFamily="sans-serif" android:layout_marginHorizontal="20.0dip" />
+</LinearLayout>

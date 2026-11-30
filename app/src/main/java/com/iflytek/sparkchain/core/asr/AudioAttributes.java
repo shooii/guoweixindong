@@ -1,0 +1,51 @@
+package com.iflytek.sparkchain.core.asr;
+
+/* JADX INFO: compiled from: r8-map-id-169cdfdd905709914693fe000b05c52c626cea2f31dd7d563f66bdedd6d7e576 */
+/* JADX INFO: loaded from: D:\XYT\逆向比特灵动\extracted\classes3.dex */
+public class AudioAttributes {
+    private int sampleRate = 16000;
+    private String encoding = "raw";
+    private int channels = 1;
+    private int bitdepth = 16;
+    private int frameSize = 0;
+
+    public int getBitdepth() {
+        return this.bitdepth;
+    }
+
+    public int getChannels() {
+        return this.channels;
+    }
+
+    public String getEncoding() {
+        return this.encoding;
+    }
+
+    public int getFrameSize() {
+        return this.frameSize;
+    }
+
+    public int getSampleRate() {
+        return this.sampleRate;
+    }
+
+    public void setBitdepth(int i) {
+        this.bitdepth = i;
+    }
+
+    public void setChannels(int i) {
+        this.channels = i;
+    }
+
+    public void setEncoding(String str) {
+        this.encoding = str;
+    }
+
+    public void setFrameSize(int i) {
+        this.frameSize = i;
+    }
+
+    public void setSampleRate(int i) {
+        this.sampleRate = i;
+    }
+}

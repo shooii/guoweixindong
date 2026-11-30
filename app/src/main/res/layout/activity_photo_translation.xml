@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/black" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_back" android:layout_width="55.0dip" android:layout_height="40.0dip" android:src="@mipmap/back" android:layout_centerVertical="true" android:paddingHorizontal="20.0dip" android:paddingVertical="12.5dip" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/iv_save" android:layout_toRightOf="@id/iv_back" android:layout_centerInParent="true" android:layout_marginHorizontal="10.0dip">
+            <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:id="@id/ll_left_language" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="13.0sp" android:textColor="@color/login_text_color" android:ellipsize="end" android:gravity="end" android:id="@id/tv_left_language" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:paddingVertical="8.0dip" />
+                <ImageView android:layout_width="10.0dip" android:layout_height="5.0dip" android:src="@mipmap/arrow_down" android:layout_marginHorizontal="11.0dip" />
+            </LinearLayout>
+            <ImageView android:padding="10.0dip" android:layout_width="35.0dip" android:layout_height="29.0dip" android:src="@mipmap/arrow_right1" android:tint="@color/login_text_color" android:layout_marginHorizontal="10.0dip" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_right_language" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" orientation="horizontal">
+                    <TextView android:textSize="13.0sp" android:textColor="@color/login_text_color" android:ellipsize="end" android:id="@id/tv_right_language" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:paddingVertical="8.0dip" />
+                    <ImageView android:layout_width="10.0dip" android:layout_height="5.0dip" android:src="@mipmap/arrow_down" android:layout_marginHorizontal="11.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:id="@id/iv_save" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@mipmap/icon_save" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:paddingVertical="8.0dip" />
+    </RelativeLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <ViewFlipper android:id="@id/switcher" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.camera.view.PreviewView android:id="@id/preview_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <com.github.chrisbanes.photoview.PhotoView android:id="@id/iv_translate_result" android:layout_width="fill_parent" android:layout_height="fill_parent" android:adjustViewBounds="true" />
+        </ViewFlipper>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_scan_area" android:background="@android:color/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="30.0dip">
+            <ImageView android:layout_gravity="center|top" android:id="@id/iv_scan_line" android:layout_width="fill_parent" android:layout_height="20.0dip" android:src="@drawable/scan_ic_light" android:scaleType="fitXY" />
+        </LinearLayout>
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_take_photo" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="12.0sp" android:textColor="@color/login_text_color" android:gravity="center" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="17.0dip" android:layout_marginBottom="10.0dip" android:text="@string/take_photo_tips" android:textAlignment="center" android:layout_marginHorizontal="20.0dip" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="52.0dip">
+            <ImageView android:id="@id/iv_take_photo" android:background="@drawable/take_photo_bg" android:clickable="true" android:layout_width="69.0dip" android:layout_height="69.0dip" android:layout_centerInParent="true" />
+            <LinearLayout android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/iv_take_photo" android:layout_centerVertical="true">
+                <ImageView android:id="@id/iv_gallery" android:padding="10.0dip" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@mipmap/icon_photo" android:layout_centerVertical="true" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_switch_translation" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_switch_translation" android:background="@mipmap/translate_press" android:layout_width="69.0dip" android:layout_height="69.0dip" android:layout_marginTop="44.0dip" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/login_text_color" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:layout_marginBottom="26.0dip" android:text="@string/translation" android:textAlignment="center" android:layout_marginHorizontal="20.0dip" />
+    </LinearLayout>
+</LinearLayout>
