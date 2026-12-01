@@ -1,70 +1,669 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Native Android workspace</title>
-    <style>
-      :root {
-        color-scheme: light dark;
-        font-family: system-ui, sans-serif;
-      }
-
-      body {
-        display: grid;
-        min-height: 100vh;
-        margin: 0;
-        place-items: center;
-        background: #faf8f4;
-        color: #242329;
-      }
-
-      main {
-        width: min(36rem, calc(100% - 3rem));
-        padding: 2rem;
-        border: 1px solid #e5e0e8;
-        border-radius: 1rem;
-        background: #fffefc;
-      }
-
-      h1 {
-        margin-top: 0;
-        color: #4f46b8;
-        font-size: 1.5rem;
-      }
-
-      code {
-        overflow-wrap: anywhere;
-      }
-
-      @media (prefers-color-scheme: dark) {
-        body {
-          background: #141319;
-          color: #f7f3fa;
-        }
-
-        main {
-          border-color: #3b3745;
-          background: #1f1d26;
-        }
-
-        h1 {
-          color: #b8adff;
-        }
-      }
-    </style>
+    <title>GuoWeiXinDong · UI Preview</title>
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <main>
-      <h1>Native Android workspace</h1>
-      <p>
-        This project runs as an Android APK and cannot be rendered in Figma
-        Make’s browser preview.
-      </p>
-      <p>
-        Production UI resources remain available in
-        <code>app/src/main/res</code>.
-      </p>
-    </main>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="i-grid" viewBox="0 0 24 24">
+          <path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+        </symbol>
+        <symbol id="i-help" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7" />
+          <path d="M9.6 9.2a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.6v.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+          <circle cx="12" cy="16.6" r="1" fill="currentColor" />
+        </symbol>
+        <symbol id="i-scan" viewBox="0 0 24 24">
+          <path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M4 12h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+        </symbol>
+        <symbol id="i-back" viewBox="0 0 24 24">
+          <path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24">
+          <path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </symbol>
+        <symbol id="i-chev" viewBox="0 0 24 24">
+          <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </symbol>
+        <symbol id="i-swap" viewBox="0 0 24 24">
+          <path d="M4 8h13l-3.2-3.2M20 16H7l3.2 3.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </symbol>
+        <symbol id="i-mic" viewBox="0 0 24 24">
+          <rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.8" />
+          <path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </symbol>
+        <symbol id="i-camera" viewBox="0 0 24 24">
+          <path d="M4.5 8.5h2.2l1.4-2h7.8l1.4 2h2.2A1.5 1.5 0 0 1 21 10v7.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5V10a1.5 1.5 0 0 1 1.5-1.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+          <circle cx="12" cy="13.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.7" />
+        </symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24">
+          <path d="M4 5.5h16v10H9l-5 4v-14z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+          <path d="M8 9.5h8M8 12.5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+        </symbol>
+        <symbol id="i-user" viewBox="0 0 24 24">
+          <circle cx="12" cy="8.5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.7" />
+          <path d="M4.8 20c.7-3.8 3.6-6 7.2-6s6.5 2.2 7.2 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+        </symbol>
+        <symbol id="i-home" viewBox="0 0 24 24">
+          <path d="M4 10.5L12 4l8 6.5V19a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1v-8.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+        </symbol>
+        <symbol id="i-ai" viewBox="0 0 24 24">
+          <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+          <path d="M18.5 15.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1z" fill="currentColor" opacity=".7" />
+        </symbol>
+        <symbol id="i-sleep" viewBox="0 0 24 24">
+          <path d="M20 14.5A8 8 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+        </symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24">
+          <path d="M12 3l7 3v5.5c0 4.2-2.9 7.7-7 9.5-4.1-1.8-7-5.3-7-9.5V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+          <path d="M9 12l2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+        </symbol>
+        <symbol id="i-doc" viewBox="0 0 24 24">
+          <path d="M6 3h8l4 4v14H6V3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+          <path d="M14 3v4h4M9 11h6M9 15h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+        </symbol>
+        <symbol id="i-play" viewBox="0 0 24 24">
+          <path d="M8 5.5l11 6.5-11 6.5v-13z" fill="currentColor" />
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24">
+          <rect x="3.5" y="5.5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.7" />
+          <path d="M4.5 7l7.5 6 7.5-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+        </symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24">
+          <rect x="5" y="10" width="14" height="10" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.7" />
+          <path d="M8.5 10V8a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+        </symbol>
+        <symbol id="i-check" viewBox="0 0 24 24">
+          <path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </symbol>
+        <symbol id="i-x" viewBox="0 0 24 24">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </symbol>
+        <symbol id="i-search" viewBox="0 0 24 24">
+          <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+          <path d="M15.5 15.5L21 21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </symbol>
+        <symbol id="i-wifi" viewBox="0 0 24 24">
+          <path d="M3 9a14 14 0 0 1 18 0M6.5 12.5a9 9 0 0 1 11 0M10 16a4 4 0 0 1 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          <circle cx="12" cy="19.4" r="1.1" fill="currentColor" />
+        </symbol>
+        <symbol id="i-buds" viewBox="0 0 120 100">
+          <g fill="currentColor">
+            <g transform="rotate(-9 37 24)">
+              <path d="M21 24c0-8.8 7.2-16 16-16s16 7.2 16 16c0 6.9-4.4 12.8-10.6 15l-.9 13.6a4.5 4.5 0 0 1-9 0L31.6 39C25.4 36.8 21 30.9 21 24z" />
+            </g>
+            <g transform="rotate(9 83 24)" opacity=".66">
+              <path d="M67 24c0-8.8 7.2-16 16-16s16 7.2 16 16c0 6.9-4.4 12.8-10.6 15l-.9 13.6a4.5 4.5 0 0 1-9 0L77.6 39C71.4 36.8 67 30.9 67 24z" />
+            </g>
+          </g>
+          <circle cx="37" cy="25" r="4.6" fill="var(--bg)" opacity=".92" />
+          <circle cx="83" cy="25" r="4.6" fill="var(--bg)" opacity=".92" />
+        </symbol>
+      </defs>
+    </svg>
+
+    <div class="shell">
+      <aside class="rail">
+        <div class="brand">
+          <div class="brand-mark">G</div>
+          <div>
+            <div class="brand-name">GuoWeiXinDong</div>
+            <span class="brand-sub">UI preview · v1.1</span>
+          </div>
+        </div>
+
+        <h2>Onboarding</h2>
+        <div class="screen-list">
+          <button class="screen-link" data-go="splash"><span class="dot"></span>Splash</button>
+          <button class="screen-link" data-go="login"><span class="dot"></span>Sign in</button>
+        </div>
+
+        <h2>Core</h2>
+        <div class="screen-list">
+          <button class="screen-link" data-go="home"><span class="dot"></span>Home</button>
+          <button class="screen-link" data-go="ai"><span class="dot"></span>AI assistant</button>
+          <button class="screen-link" data-go="personal"><span class="dot"></span>Me</button>
+        </div>
+
+        <h2>Translate</h2>
+        <div class="screen-list">
+          <button class="screen-link" data-go="face"><span class="dot"></span>Face to face</button>
+          <button class="screen-link" data-go="text"><span class="dot"></span>Text</button>
+          <button class="screen-link" data-go="photo"><span class="dot"></span>Photo</button>
+          <button class="screen-link" data-go="recordings"><span class="dot"></span>Recordings</button>
+        </div>
+
+        <h2>Devices</h2>
+        <div class="screen-list">
+          <button class="screen-link" data-go="devices"><span class="dot"></span>Empty state</button>
+          <button class="screen-link" data-go="pairing"><span class="dot"></span>Scanning</button>
+        </div>
+
+        <h2>Account</h2>
+        <div class="screen-list">
+          <button class="screen-link" data-go="settings"><span class="dot"></span>Settings</button>
+        </div>
+      </aside>
+
+      <main class="stage">
+        <div class="stage-head">
+          <div>
+            <p class="stage-title" id="stageTitle">Home</p>
+            <p class="stage-note" id="stageNote">Connected device, translation entries, AI assistant</p>
+          </div>
+          <div class="switches">
+            <button class="switch" id="prevBtn" aria-label="Previous screen">←</button>
+            <button class="switch" id="nextBtn" aria-label="Next screen">→</button>
+            <button class="switch" id="themeBtn" aria-pressed="false">Dark studio</button>
+          </div>
+        </div>
+
+        <div class="phone">
+          <div class="status tone-light" id="statusBar">
+            <span>9:41</span>
+            <span class="icons">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 17h3v4H2zM7 13h3v8H7zM12 9h3v12h-3zM17 5h3v16h-3z" /></svg>
+              <svg><use href="#i-wifi" /></svg>
+              <svg viewBox="0 0 26 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1.5" y="7" width="20" height="10" rx="3" /><rect x="3.5" y="9" width="15" height="6" rx="1.6" fill="currentColor" stroke="none" /><path d="M23.5 10.5v3" stroke-linecap="round" /></svg>
+            </span>
+          </div>
+
+          <!-- SPLASH -->
+          <section class="screen tone-light" data-screen="splash" data-title="Splash" data-note="Brand lockup on warm porcelain">
+            <div class="splash" style="display:grid;height:100%;place-content:center;justify-items:center;gap:18px;padding-bottom:60px">
+              <div class="brand-mark" style="width:64px;height:64px;border-radius:20px;font-size:28px">G</div>
+              <div style="text-align:center">
+                <div style="font-size:22px;font-weight:750;letter-spacing:-0.02em">果为芯动</div>
+                <div style="margin-top:6px;font-size:10px;font-weight:650;letter-spacing:0.22em;color:var(--muted)">GUOWEI XINDONG</div>
+              </div>
+              <div class="tag">Translation earbuds</div>
+            </div>
+            <div class="home-indicator"></div>
+          </section>
+
+          <!-- LOGIN -->
+          <section class="screen tone-light" data-screen="login" data-title="Sign in" data-note="Email or phone, one clear primary action">
+            <div class="content scroll" style="padding-top:18px">
+              <div style="display:flex;align-items:center;gap:10px;margin:8px 0 6px">
+                <div class="brand-mark" style="width:30px;height:30px;border-radius:10px;font-size:14px">G</div>
+                <div>
+                  <div style="font-size:16px;font-weight:700;letter-spacing:-0.01em">果为芯动</div>
+                  <div style="font-size:9px;font-weight:650;letter-spacing:0.2em;color:var(--muted)">GUOWEI XINDONG</div>
+                </div>
+              </div>
+              <h1 class="h1" style="margin-top:26px">Welcome back</h1>
+              <p class="p" style="margin-top:8px">Sign in to pair your earbuds and keep your translations in sync.</p>
+
+              <div class="stack" style="margin-top:26px">
+                <div class="field">
+                  <span class="glyph"><svg><use href="#i-mail" /></svg></span>
+                  <span class="placeholder">Please enter email</span>
+                </div>
+                <div class="field">
+                  <span class="glyph"><svg><use href="#i-shield" /></svg></span>
+                  <span class="placeholder">Please enter verification code</span>
+                  <span class="divider-v"></span>
+                  <span class="action">Send code</span>
+                </div>
+              </div>
+
+              <div style="display:flex;align-items:center;gap:10px;margin:10px 4px 0">
+                <span style="position:relative;display:inline-block;width:34px;height:20px;border-radius:999px;background:var(--primary)">
+                  <span style="position:absolute;top:3px;right:3px;width:14px;height:14px;border-radius:50%;background:#fff"></span>
+                </span>
+                <span style="font-size:11.5px;color:var(--muted)">Remember this account</span>
+              </div>
+
+              <div class="stack" style="margin-top:22px">
+                <button class="btn btn-primary" disabled>Login</button>
+                <button class="btn btn-ghost">Login by phone</button>
+              </div>
+
+              <p style="margin:34px 0 0;text-align:center;font-size:11px;color:var(--muted);line-height:1.6">
+                By continuing you agree to our
+                <span style="color:var(--primary);font-weight:600">User Agreement</span> and
+                <span style="color:var(--primary);font-weight:600">Privacy Policy</span>.
+              </p>
+            </div>
+            <div class="home-indicator"></div>
+          </section>
+
+          <!-- HOME -->
+          <section class="screen tone-dark dark" data-screen="home" data-title="Home" data-note="Connected device, translation entries, AI assistant">
+            <div class="topbar">
+              <button class="icon-btn" aria-label="Devices"><svg><use href="#i-grid" /></svg></button>
+              <p class="title">果为芯动</p>
+              <button class="icon-btn" aria-label="Help"><svg><use href="#i-help" /></svg></button>
+              <button class="icon-btn" aria-label="Add device"><svg><use href="#i-scan" /></svg></button>
+            </div>
+            <div class="content scroll">
+              <div class="hero">
+                <span class="halo"></span>
+                <svg viewBox="0 0 120 100" style="color: var(--primary)"><use href="#i-buds" /></svg>
+              </div>
+              <div class="status-line"><span class="led"></span>Disconnected</div>
+              <div class="meter">
+                <span>L 100%</span>
+                <span class="bar"><span></span></span>
+                <span>R 100%</span>
+              </div>
+
+              <div class="section-head">
+                <span class="label">AI Translation</span>
+                <span class="more">More <svg width="14" height="14" viewBox="0 0 24 24"><use href="#i-chev" /></svg></span>
+              </div>
+
+              <div class="tap-row">
+                <span class="glyph"><svg><use href="#i-chat" /></svg></span>
+                <span class="body">
+                  <span class="t">Face-to-face translation</span>
+                  <span class="s">Two people, two languages, one conversation</span>
+                </span>
+                <span class="chev"><svg><use href="#i-chev" /></svg></span>
+              </div>
+              <div class="tap-row">
+                <span class="glyph"><svg><use href="#i-mic" /></svg></span>
+                <span class="body">
+                  <span class="t">Call translation</span>
+                  <span class="s">Real-time translation for voice and video calls</span>
+                </span>
+                <span class="chev"><svg><use href="#i-chev" /></svg></span>
+              </div>
+              <div class="tap-row">
+                <span class="glyph"><svg><use href="#i-camera" /></svg></span>
+                <span class="body">
+                  <span class="t">Photo translation</span>
+                  <span class="s">Menu, road sign translation, etc.</span>
+                </span>
+                <span class="chev"><svg><use href="#i-chev" /></svg></span>
+              </div>
+
+              <div class="section-head">
+                <span class="label">AI Assistant</span>
+              </div>
+              <div class="tap-row">
+                <span class="glyph"><svg><use href="#i-ai" /></svg></span>
+                <span class="body">
+                  <span class="t">Meeting Assistant</span>
+                  <span class="s">Record, transcribe and summarize</span>
+                </span>
+                <span class="chev"><svg><use href="#i-chev" /></svg></span>
+              </div>
+            </div>
+            <nav class="tabs">
+              <span class="tab active"><svg><use href="#i-home" /></svg>Home</span>
+              <span class="tab"><svg><use href="#i-ai" /></svg>AI</span>
+              <span class="tab"><svg><use href="#i-sleep" /></svg>Sleep Aid</span>
+              <span class="tab"><svg><use href="#i-user" /></svg>Me</span>
+            </nav>
+            <div class="home-indicator"></div>
+          </section>
+
+          <!-- FACE TO FACE -->
+          <section class="screen tone-light" data-screen="face" data-title="Face to face" data-note="Two language pickers, one start action">
+            <div class="topbar">
+              <button class="icon-btn"><svg><use href="#i-back" /></svg></button>
+              <p class="title">Face to Face</p>
+              <button class="icon-btn"><svg><use href="#i-help" /></svg></button>
+            </div>
+            <div class="content">
+              <div class="pair">
+                <div class="ear">
+                  <svg viewBox="0 0 120 100" style="color: var(--primary)"><use href="#i-buds" /></svg>
+                  <span class="cap">Other</span>
+                </div>
+                <button class="swap"><svg><use href="#i-swap" /></svg></button>
+                <div class="ear">
+                  <svg viewBox="0 0 120 100" style="color: var(--primary)"><use href="#i-buds" /></svg>
+                  <span class="cap">Me</span>
+                </div>
+              </div>
+
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px">
+                <div class="picker">English (US)<svg><use href="#i-chev" /></svg></div>
+                <div class="picker">简体中文<svg><use href="#i-chev" /></svg></div>
+              </div>
+
+              <p class="hint">The other party wears the left earbud, you wear the right. Speak your own language and the app translates both sides.</p>
+
+              <div class="card pad" style="margin-top:22px;display:flex;gap:12px;align-items:flex-start">
+                <span class="glyph" style="display:grid;width:34px;height:34px;flex:0 0 34px;place-items:center;border-radius:12px;background:var(--primary-soft);color:var(--primary)">
+                  <svg width="18" height="18"><use href="#i-shield" /></svg>
+                </span>
+                <div>
+                  <div style="font-size:12.5px;font-weight:650">Live voice, two directions</div>
+                  <div style="margin-top:4px;font-size:11.5px;line-height:1.5;color:var(--muted)">Speech is translated as you talk. No need to pass the phone back and forth.</div>
+                </div>
+              </div>
+            </div>
+            <div class="mic-row" style="padding-bottom:18px">
+              <div class="mic"><span class="orb"><svg><use href="#i-mic" /></svg></span><span class="cap">English (US)</span></div>
+              <div class="mic"><span class="orb"><svg><use href="#i-mic" /></svg></span><span class="cap">简体中文</span></div>
+            </div>
+            <div class="home-indicator"></div>
+          </section>
+
+          <!-- TEXT -->
+          <section class="screen tone-light" data-screen="text" data-title="Text translation" data-note="Large editable canvas, instant language swap">
+            <div class="topbar">
+              <button class="icon-btn"><svg><use href="#i-back" /></svg></button>
+              <p class="title">Text Translation</p>
+              <button class="icon-btn"><svg><use href="#i-search" /></svg></button>
+            </div>
+            <div class="content" style="display:flex;flex-direction:column">
+              <div class="card" style="flex:1;display:flex;flex-direction:column;padding:6px 4px">
+                <div class="pane" style="flex:1">
+                  <div class="lang">English (US) <svg><use href="#i-chev" /></svg></div>
+                  <div class="ghost-text">Please enter text</div>
+                </div>
+                <div class="swap-line"><span class="sw"><svg><use href="#i-swap" /></svg></span></div>
+                <div class="pane" style="flex:1">
+                  <div class="lang">简体中文 <svg><use href="#i-chev" /></svg></div>
+                  <div class="ghost-text">Translation appears here</div>
+                </div>
+              </div>
+              <div style="display:grid;grid-template-columns:1fr auto;gap:10px;margin-top:14px">
+                <button class="btn btn-primary" style="min-height:52px">Translate</button>
+                <button class="btn btn-ghost" style="width:56px;min-height:52px;padding:0"><svg width="20" height="20"><use href="#i-mic" /></svg></button>
+              </div>
+            </div>
+            <div class="home-indicator"></div>
+          </section>
+
+          <!-- PHOTO -->
+          <section class="screen tone-light" data-screen="photo" data-title="Photo translation" data-note="Camera-first, minimal chrome">
+            <div class="topbar">
+              <button class="icon-btn" style="color:#f5f7f6"><svg><use href="#i-x" /></svg></button>
+              <p class="title" style="color:#f5f7f6">Photo Translation</p>
+              <button class="icon-btn" style="color:#f5f7f6"><svg><use href="#i-help" /></svg></button>
+            </div>
+            <div class="content" style="background:#0f1414;margin:0 0 0;padding:6px 16px 0;border-radius:0">
+              <div class="camera">
+                <div class="frame">
+                  <div class="lines"><i></i><i></i><i></i></div>
+                </div>
+                <div class="caption">Point at text to translate</div>
+              </div>
+              <div class="shutter">
+                <span class="side"><svg width="18" height="18"><use href="#i-search" /></svg></span>
+                <span class="snap"><svg width="24" height="24"><use href="#i-camera" /></svg></span>
+                <span class="side"><svg width="18" height="18"><use href="#i-grid" /></svg></span>
+              </div>
+              <div class="thumbs"><span class="th"></span><span class="th"></span><span class="th"></span><span class="th"></span></div>
+            </div>
+            <div class="home-indicator" style="color:#f5f7f6"></div>
+          </section>
+
+          <!-- DEVICES EMPTY -->
+          <section class="screen tone-light" data-screen="devices" data-title="Devices — empty" data-note="Designed empty state with one clear action">
+            <div class="topbar">
+              <button class="icon-btn"><svg><use href="#i-back" /></svg></button>
+              <p class="title">My Devices</p>
+              <button class="icon-btn"><svg><use href="#i-plus" /></svg></button>
+            </div>
+            <div class="content" style="padding-bottom:24px">
+              <div class="empty">
+                <div class="art"><svg viewBox="0 0 120 100"><use href="#i-buds" /></svg></div>
+                <h2 class="h2">No earbuds yet</h2>
+                <p class="p">Turn on your earbuds and keep them close to the phone. Pairing takes about 10 seconds.</p>
+                <div class="actions">
+                  <button class="btn btn-primary">Add device</button>
+                  <button class="btn btn-ghost">How to pair</button>
+                </div>
+              </div>
+            </div>
+            <div class="home-indicator"></div>
+          </section>
+
+          <!-- PAIRING -->
+          <section class="screen tone-light" data-screen="pairing" data-title="Scanning" data-note="Radar state with found device and cancel">
+            <div class="topbar">
+              <button class="icon-btn"><svg><use href="#i-back" /></svg></button>
+              <p class="title">Add Device</p>
+              <span style="width:44px"></span>
+            </div>
+            <div class="content" style="display:flex;flex-direction:column;align-items:center;padding-top:18px">
+              <div style="position:relative;display:grid;width:220px;height:220px;place-items:center">
+                <span style="position:absolute;inset:0;border-radius:50%;border:1px solid var(--line)"></span>
+                <span style="position:absolute;inset:34px;border-radius:50%;border:1px solid var(--line)"></span>
+                <span style="position:absolute;inset:68px;border-radius:50%;border:1px solid var(--line)"></span>
+                <span style="position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,rgba(14,110,116,.18),transparent 62%)"></span>
+                <svg viewBox="0 0 120 100" style="position:relative;width:104px;height:88px;color:var(--primary)"><use href="#i-buds" /></svg>
+              </div>
+              <h2 class="h2" style="margin-top:26px">Searching for earbuds…</h2>
+              <p class="p" style="margin-top:8px;text-align:center">Keep the case open and the earbuds within 1 meter.</p>
+
+              <div class="tap-row" style="width:100%;margin-top:28px;border-color:var(--primary)">
+                <span class="glyph"><svg><use href="#i-buds" /></svg></span>
+                <span class="body">
+                  <span class="t">GW-T1 · Left + Right</span>
+                  <span class="s">Ready to pair · 82%</span>
+                </span>
+                <button class="btn btn-primary" style="width:auto;min-height:40px;padding:0 18px;font-size:12px">Connect</button>
+              </div>
+              <button class="btn btn-ghost" style="margin-top:16px">Cancel</button>
+            </div>
+            <div class="home-indicator"></div>
+          </section>
+
+          <!-- RECORDINGS -->
+          <section class="screen tone-light" data-screen="recordings" data-title="Recordings" data-note="Playback list with duration, date and language pair">
+            <div class="topbar">
+              <button class="icon-btn"><svg><use href="#i-back" /></svg></button>
+              <p class="title">Recordings</p>
+              <button class="icon-btn"><svg><use href="#i-search" /></svg></button>
+            </div>
+            <div class="content scroll">
+              <div style="display:flex;gap:8px;margin:2px 0 14px">
+                <span class="tag">All</span>
+                <span class="tag" style="background:var(--surface-2);color:var(--muted)">This week</span>
+                <span class="tag" style="background:var(--surface-2);color:var(--muted)">Meetings</span>
+              </div>
+
+              <div class="rec">
+                <span class="play"><svg><use href="#i-play" /></svg></span>
+                <span style="flex:1">
+                  <span class="t">Client call — Berlin office</span>
+                  <span class="s">EN ↔ DE · 12 Jun</span>
+                </span>
+                <span class="dur">04:12</span>
+              </div>
+              <div class="rec">
+                <span class="play"><svg><use href="#i-play" /></svg></span>
+                <span style="flex:1">
+                  <span class="t">Hotel check-in</span>
+                  <span class="s">EN ↔ ES · 11 Jun</span>
+                </span>
+                <span class="dur">01:38</span>
+              </div>
+              <div class="rec">
+                <span class="play"><svg><use href="#i-play" /></svg></span>
+                <span style="flex:1">
+                  <span class="t">Trade show booth notes</span>
+                  <span class="s">EN ↔ FR · 10 Jun</span>
+                </span>
+                <span class="dur">08:05</span>
+              </div>
+
+              <div class="section-head"><span class="label">Meeting summaries</span><span class="more">See all</span></div>
+              <div class="card pad">
+                <div style="display:flex;align-items:center;gap:10px">
+                  <span class="glyph" style="display:grid;width:34px;height:34px;place-items:center;border-radius:11px;background:var(--primary-soft);color:var(--primary)"><svg width="17" height="17"><use href="#i-ai" /></svg></span>
+                  <div style="flex:1">
+                    <div style="font-size:12.5px;font-weight:650">Q3 distributor sync</div>
+                    <div style="font-size:11px;color:var(--muted);margin-top:2px">Summary ready · 6 action items</div>
+                  </div>
+                  <span class="chev"><svg><use href="#i-chev" /></svg></span>
+                </div>
+              </div>
+            </div>
+            <div class="home-indicator"></div>
+          </section>
+
+          <!-- AI -->
+          <section class="screen tone-dark dark" data-screen="ai" data-title="AI assistant" data-note="Recording, transcription and summaries">
+            <div class="topbar">
+              <span style="width:44px"></span>
+              <p class="title">AI Assistant</p>
+              <button class="icon-btn"><svg><use href="#i-help" /></svg></button>
+            </div>
+            <div class="content scroll">
+              <h1 class="h1" style="margin-top:6px">Capture the room.</h1>
+              <p class="p" style="margin-top:8px">Record a meeting and get a bilingual transcript and summary.</p>
+
+              <div class="card pad" style="margin-top:20px;background:linear-gradient(150deg,rgba(18,138,144,.22),transparent 70%)">
+                <div style="display:flex;align-items:center;justify-content:space-between">
+                  <div>
+                    <div style="font-size:13px;font-weight:650">Start a meeting</div>
+                    <div style="font-size:11px;color:var(--muted);margin-top:3px">EN ↔ 中文 · auto detect</div>
+                  </div>
+                  <span class="orb" style="display:grid;width:52px;height:52px;place-items:center;border-radius:50%;background:var(--primary);color:#0b1f20">
+                    <svg width="20" height="20"><use href="#i-mic" /></svg>
+                  </span>
+                </div>
+                <div class="wave" style="margin-top:16px">
+                  <i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:85%"></i><i style="height:40%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:55%"></i>
+                </div>
+              </div>
+
+              <div class="section-head"><span class="label">Recent</span><span class="more">See all</span></div>
+              <div class="rec">
+                <span class="play"><svg><use href="#i-play" /></svg></span>
+                <span style="flex:1">
+                  <span class="t">Distributor sync</span>
+                  <span class="s">Today · 24:10 · 6 actions</span>
+                </span>
+                <span class="dur">Ready</span>
+              </div>
+              <div class="rec">
+                <span class="play"><svg><use href="#i-play" /></svg></span>
+                <span style="flex:1">
+                  <span class="t">Product training</span>
+                  <span class="s">Yesterday · 18:42</span>
+                </span>
+                <span class="dur">Ready</span>
+              </div>
+            </div>
+            <nav class="tabs">
+              <span class="tab"><svg><use href="#i-home" /></svg>Home</span>
+              <span class="tab active"><svg><use href="#i-ai" /></svg>AI</span>
+              <span class="tab"><svg><use href="#i-sleep" /></svg>Sleep Aid</span>
+              <span class="tab"><svg><use href="#i-user" /></svg>Me</span>
+            </nav>
+            <div class="home-indicator"></div>
+          </section>
+
+          <!-- SETTINGS -->
+          <section class="screen tone-light" data-screen="settings" data-title="Settings" data-note="Grouped legal links, quiet sign-out">
+            <div class="topbar">
+              <button class="icon-btn"><svg><use href="#i-back" /></svg></button>
+              <p class="title">Settings</p>
+              <span style="width:44px"></span>
+            </div>
+            <div class="content scroll">
+              <div class="list">
+                <div class="li">
+                  <span class="glyph"><svg><use href="#i-shield" /></svg></span>
+                  <span class="t">Privacy Agreement</span>
+                  <span class="chev"><svg><use href="#i-chev" /></svg></span>
+                </div>
+                <div class="li">
+                  <span class="glyph"><svg><use href="#i-doc" /></svg></span>
+                  <span class="t">User Agreement</span>
+                  <span class="chev"><svg><use href="#i-chev" /></svg></span>
+                </div>
+              </div>
+
+              <div style="margin-top:14px">
+                <button class="btn btn-ghost">Logout</button>
+              </div>
+              <button class="danger" style="margin-top:8px">Delete Account</button>
+
+              <div class="card pad" style="margin-top:26px">
+                <div style="font-size:11px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)">App</div>
+                <div style="display:flex;justify-content:space-between;margin-top:10px;font-size:12.5px">
+                  <span>Version</span><span style="color:var(--muted)">1.0.58 (71)</span>
+                </div>
+              </div>
+            </div>
+            <div class="home-indicator"></div>
+          </section>
+
+          <!-- PERSONAL -->
+          <section class="screen tone-light" data-screen="personal" data-title="Me" data-note="Identity, membership, account tools">
+            <div class="content scroll" style="padding-top:14px">
+              <div class="profile">
+                <div class="avatar">T</div>
+                <div>
+                  <div style="font-size:17px;font-weight:700;letter-spacing:-.01em">Teasure</div>
+                  <div class="plan">Free plan · 2 devices</div>
+                </div>
+              </div>
+
+              <div class="pro">
+                <div class="k">Guowei Pro</div>
+                <div class="t">Unlimited translation</div>
+                <div class="s">Offline packs for 12 languages, meeting summaries and priority support.</div>
+                <span class="cta">Upgrade <svg width="12" height="12" viewBox="0 0 24 24"><use href="#i-chev" /></svg></span>
+              </div>
+
+              <div class="section-head"><span class="label">Account</span></div>
+              <div class="list">
+                <div class="li"><span class="glyph"><svg><use href="#i-buds" /></svg></span><span class="t">My devices</span><span class="chev"><svg><use href="#i-chev" /></svg></span></div>
+                <div class="li"><span class="glyph"><svg><use href="#i-chat" /></svg></span><span class="t">Translation history</span><span class="chev"><svg><use href="#i-chev" /></svg></span></div>
+                <div class="li"><span class="glyph"><svg><use href="#i-play" /></svg></span><span class="t">Recordings</span><span class="chev"><svg><use href="#i-chev" /></svg></span></div>
+              </div>
+              <div class="list" style="margin-top:12px">
+                <div class="li"><span class="glyph"><svg><use href="#i-help" /></svg></span><span class="t">Help &amp; support</span><span class="chev"><svg><use href="#i-chev" /></svg></span></div>
+                <div class="li"><span class="glyph"><svg><use href="#i-shield" /></svg></span><span class="t">Warranty &amp; service</span><span class="chev"><svg><use href="#i-chev" /></svg></span></div>
+                <div class="li"><span class="glyph"><svg><use href="#i-doc" /></svg></span><span class="t">About</span><span class="chev"><svg><use href="#i-chev" /></svg></span></div>
+              </div>
+            </div>
+            <nav class="tabs">
+              <span class="tab"><svg><use href="#i-home" /></svg>Home</span>
+              <span class="tab"><svg><use href="#i-ai" /></svg>AI</span>
+              <span class="tab"><svg><use href="#i-sleep" /></svg>Sleep Aid</span>
+              <span class="tab active"><svg><use href="#i-user" /></svg>Me</span>
+            </nav>
+            <div class="home-indicator"></div>
+          </section>
+        </div>
+      </main>
+
+      <aside class="spec">
+        <h2>This screen</h2>
+        <div class="block">
+          <h3 id="specTitle">Home</h3>
+          <ul id="specList"></ul>
+        </div>
+
+        <h2>Tokens</h2>
+        <div class="block">
+          <div class="swatches">
+            <span class="sw"><i style="background:#faf8f4"></i>#FAF8F4</span>
+            <span class="sw"><i style="background:#0e6e74"></i>#0E6E74</span>
+            <span class="sw"><i style="background:#1f1d24"></i>#1F1D24</span>
+            <span class="sw"><i style="background:#fffdf9"></i>#FFFDF9</span>
+            <span class="sw"><i style="background:#121717"></i>#121717</span>
+            <span class="sw"><i style="background:#5fd3d8"></i>#5FD3D8</span>
+          </div>
+        </div>
+
+        <h2>Alignment</h2>
+        <div class="block">
+          <p style="margin:0;font-size:11.5px;line-height:1.6;color:var(--soft)">
+            Every token here maps to <code style="font-size:10.5px">values/colors.xml</code> and
+            <code style="font-size:10.5px">values-night/colors.xml</code>. Layout changes must keep existing
+            resource IDs so the precompiled classes and <code style="font-size:10.5px">stable-ids.txt</code> keep working.
+          </p>
+        </div>
+      </aside>
+    </div>
+
+    <script src="./app.js"></script>
   </body>
 </html>

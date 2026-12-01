@@ -1,5 +1,5 @@
 {
-  "description": "A setup-focused project workspace that prepares and verifies deployment and preview configurations for newly imported apps.",
+  "description": "GuoWeiXinDong translation-earbud app: native Android source plus a browser mirror of the full UI for design review.",
   "robots": {
     "index": false
   },
