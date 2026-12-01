@@ -1,0 +1,10 @@
+{
+  "description": "A setup-focused project workspace that prepares and verifies deployment and preview configurations for newly imported apps.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
