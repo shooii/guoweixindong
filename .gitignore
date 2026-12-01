@@ -22,3 +22,6 @@ app/src/main/res.direct-unpack-backup/
 # OS
 .DS_Store
 Thumbs.db
+
+# Local build artifacts
+/dist/
