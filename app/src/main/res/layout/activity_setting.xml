@@ -1,33 +1,32 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:orientation="vertical" android:background="@color/primary_background" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
-  xmlns:android="http://schemas.android.com/apk/res/android">
+<?xml version='1.0' encoding='UTF-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:background="@color/primary_background" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
     <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
-        <ImageView android:id="@id/iv_back" android:layout_width="55.0dip" android:layout_height="40.0dip" android:src="@mipmap/back" android:layout_centerVertical="true" android:paddingHorizontal="20.0dip" android:paddingVertical="12.5dip" />
-        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting" android:layout_centerInParent="true" android:fontFamily="sans-serif-medium" />
+        <ImageView android:id="@id/iv_back" android:layout_width="56.0dip" android:layout_height="48.0dip" android:src="@mipmap/back" android:layout_centerVertical="true" android:paddingHorizontal="20.0dip" android:paddingVertical="12.5dip"/>
+        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting" android:layout_centerInParent="true" android:fontFamily="sans-serif-medium"/>
     </RelativeLayout>
     <ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="10.0dip" android:layout_weight="1.0">
         <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="20.0dip">
             <LinearLayout android:orientation="vertical" android:background="@drawable/login_edit_background" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
-                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_privacy_policy" android:background="@drawable/list_first_item_bg" android:padding="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
-                    <ImageView android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/icon_privacy_policy" />
-                    <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/privacy_policy_1" android:layout_weight="1.0" android:layout_marginStart="10.0dip" />
-                    <ImageView android:layout_width="8.0dip" android:layout_height="8.0dip" android:src="@mipmap/arrow_right" android:layout_marginStart="8.0dip" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_privacy_policy" android:background="@drawable/list_first_item_bg" android:padding="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="56.0dip">
+                    <ImageView android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/icon_privacy_policy"/>
+                    <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/privacy_policy_1" android:layout_weight="1.0" android:layout_marginStart="10.0dip"/>
+                    <ImageView android:layout_width="8.0dip" android:layout_height="8.0dip" android:src="@mipmap/arrow_right" android:layout_marginStart="8.0dip"/>
                 </LinearLayout>
-                <View android:background="@color/personal_divider" android:layout_width="fill_parent" android:layout_height="0.30000007dip" android:layout_marginStart="42.0dip" />
-                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_user_agreement" android:background="@drawable/list_last_item_bg" android:padding="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
-                    <ImageView android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/icon_user_agreement" />
-                    <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/user_agreement_1" android:layout_weight="1.0" android:layout_marginStart="10.0dip" />
-                    <ImageView android:layout_width="8.0dip" android:layout_height="8.0dip" android:src="@mipmap/arrow_right" android:layout_marginStart="8.0dip" />
+                <View android:background="@color/personal_divider" android:layout_width="fill_parent" android:layout_height="0.30000007dip" android:layout_marginStart="42.0dip"/>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_user_agreement" android:background="@drawable/list_last_item_bg" android:padding="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="56.0dip">
+                    <ImageView android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/icon_user_agreement"/>
+                    <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/user_agreement_1" android:layout_weight="1.0" android:layout_marginStart="10.0dip"/>
+                    <ImageView android:layout_width="8.0dip" android:layout_height="8.0dip" android:src="@mipmap/arrow_right" android:layout_marginStart="8.0dip"/>
                 </LinearLayout>
             </LinearLayout>
-            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_logout" android:background="@drawable/item_device_bg" android:padding="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
-                <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/logout" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_logout" android:background="@drawable/item_device_bg" android:padding="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:minHeight="56.0dip">
+                <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/logout"/>
             </LinearLayout>
-            <TextView android:textSize="14.0sp" android:textColor="@color/color_end" android:id="@id/tv_account_cancel" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/account_delete" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/color_end" android:id="@id/tv_account_cancel" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/account_delete" android:minHeight="56.0dip"/>
         </LinearLayout>
     </ScrollView>
-    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_registration" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip">
-        <TextView android:textSize="11.0sp" android:textColor="@color/add_device_tips" android:gravity="center" android:id="@id/tv_registration_icp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="粤ICP备2025376069号-2A >" android:paddingVertical="5.0dip" />
-        <TextView android:textColor="@color/add_device_tips" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DeepSeek大模型 备案号: 网信算备330105747635301240017号" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8.0sp" android:autoSizeMaxTextSize="10.0sp" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_registration" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:minHeight="56.0dip">
+        <TextView android:textSize="11.0sp" android:textColor="@color/add_device_tips" android:gravity="center" android:id="@id/tv_registration_icp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="粤ICP备2025376069号-2A &gt;" android:paddingVertical="5.0dip"/>
+        <TextView android:textColor="@color/add_device_tips" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DeepSeek大模型 备案号: 网信算备330105747635301240017号" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8.0sp" android:autoSizeMaxTextSize="10.0sp"/>
     </LinearLayout>
 </LinearLayout>

@@ -1,28 +1,27 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
-  xmlns:android="http://schemas.android.com/apk/res/android">
+<?xml version='1.0' encoding='UTF-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
     <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="10.0dip">
-        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ai" android:layout_centerInParent="true" android:fontFamily="sans-serif-medium" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ai" android:layout_centerInParent="true" android:fontFamily="sans-serif-medium"/>
     </RelativeLayout>
-    <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/can_do" android:fontFamily="sans-serif-medium" android:layout_marginHorizontal="15.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/can_do" android:fontFamily="sans-serif-medium" android:layout_marginHorizontal="15.0dip"/>
     <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginHorizontal="15.0dip">
-        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_ai_dynamic" android:background="@drawable/ai_item_bg" android:padding="10.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
-            <ImageView android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@mipmap/ai_logo_hw" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_ai_dynamic" android:background="@drawable/ai_item_bg" android:padding="20.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:minHeight="112.0dip">
+            <ImageView android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@mipmap/ai_logo_hw"/>
             <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="10.0dip">
-                <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DeepSeek" />
-                <TextView android:textSize="11.0sp" android:textColor="@color/text_color_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/ai_dynamic_desc" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DeepSeek"/>
+                <TextView android:textSize="11.0sp" android:textColor="@color/text_color_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/ai_dynamic_desc"/>
             </LinearLayout>
         </LinearLayout>
-        <View android:layout_width="50.0dip" android:layout_height="0.0dip" />
+        <View android:layout_width="50.0dip" android:layout_height="0.0dip"/>
     </LinearLayout>
     <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginHorizontal="15.0dip">
-        <LinearLayout android:orientation="horizontal" android:id="@id/ll_meeting" android:background="@drawable/ai_item_bg" android:padding="10.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
-            <ImageView android:layout_gravity="center_vertical" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@mipmap/ai_meeting" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_meeting" android:background="@drawable/ai_item_bg" android:padding="20.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:minHeight="112.0dip">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@mipmap/ai_meeting"/>
             <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="10.0dip">
-                <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/meeting_assistant" android:layout_marginEnd="15.0dip" />
-                <TextView android:textSize="11.0sp" android:textColor="@color/text_color_hint" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/ai_meeting_desc" android:maxLines="1" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/meeting_assistant" android:layout_marginEnd="15.0dip"/>
+                <TextView android:textSize="11.0sp" android:textColor="@color/text_color_hint" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/ai_meeting_desc" android:maxLines="1"/>
             </LinearLayout>
         </LinearLayout>
-        <View android:layout_width="50.0dip" android:layout_height="0.0dip" />
+        <View android:layout_width="50.0dip" android:layout_height="0.0dip"/>
     </LinearLayout>
 </LinearLayout>

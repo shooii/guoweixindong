@@ -1,13 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/item_device_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_device_content" android:layout_width="fill_parent" android:layout_height="fill_parent">
-        <ImageView android:id="@id/item_device_icon" android:layout_width="35.0dip" android:layout_height="20.0dip" android:src="@mipmap/item_device_icon1" android:layout_marginStart="16.0dip" android:layout_marginEnd="19.0dip" android:layout_marginVertical="25.0dip" />
-        <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:id="@id/item_device_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="" android:layout_weight="1.0" android:fontFamily="sans-serif" />
-        <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:id="@id/item_device_state" android:background="@drawable/login_primary_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/device_link" android:fontFamily="sans-serif" android:layout_marginStart="16.0dip" android:layout_marginEnd="25.0dip" android:paddingHorizontal="15.5dip" android:paddingVertical="2.0dip" />
+<?xml version='1.0' encoding='UTF-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/item_device_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_device_content" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minHeight="80.0dip">
+        <ImageView android:id="@id/item_device_icon" android:layout_width="35.0dip" android:layout_height="20.0dip" android:src="@mipmap/item_device_icon1" android:layout_marginStart="16.0dip" android:layout_marginEnd="19.0dip" android:layout_marginVertical="25.0dip"/>
+        <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:id="@id/item_device_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="" android:layout_weight="1.0" android:fontFamily="sans-serif"/>
+        <TextView android:textSize="14.0sp" android:textColor="@color/primary_text_color" android:id="@id/item_device_state" android:background="@drawable/login_primary_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/device_link" android:fontFamily="sans-serif" android:layout_marginStart="16.0dip" android:layout_marginEnd="25.0dip" android:paddingHorizontal="18.0dip" android:paddingVertical="2.0dip" android:minHeight="48.0dip" android:gravity="center"/>
     </LinearLayout>
-    <LinearLayout android:id="@id/item_device_unbind" android:layout_width="80.0dip" android:layout_height="fill_parent">
-        <View android:background="@color/nav_text_normal" android:layout_width="0.5dip" android:layout_height="fill_parent" />
-        <TextView android:textSize="16.0sp" android:textColor="@color/nav_text_checked" android:gravity="center" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/device_item_unbind" />
+    <LinearLayout android:id="@id/item_device_unbind" android:layout_width="80.0dip" android:layout_height="fill_parent" android:minWidth="80.0dip">
+        <View android:background="@color/nav_text_normal" android:layout_width="0.5dip" android:layout_height="fill_parent"/>
+        <TextView android:textSize="16.0sp" android:textColor="@color/nav_text_checked" android:gravity="center" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/device_item_unbind"/>
     </LinearLayout>
 </LinearLayout>

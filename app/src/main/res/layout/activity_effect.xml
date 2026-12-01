@@ -1,19 +1,18 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:orientation="vertical" android:background="@color/primary_background" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
-  xmlns:android="http://schemas.android.com/apk/res/android">
+<?xml version='1.0' encoding='UTF-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:background="@color/primary_background" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
     <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
-        <ImageView android:id="@id/iv_back" android:layout_width="55.0dip" android:layout_height="40.0dip" android:src="@mipmap/back" android:layout_centerVertical="true" android:paddingHorizontal="20.0dip" android:paddingVertical="12.5dip" />
-        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/earphone_effect" android:layout_centerInParent="true" android:fontFamily="sans-serif-medium" />
+        <ImageView android:id="@id/iv_back" android:layout_width="56.0dip" android:layout_height="48.0dip" android:src="@mipmap/back" android:layout_centerVertical="true" android:paddingHorizontal="20.0dip" android:paddingVertical="12.5dip"/>
+        <TextView android:textSize="16.0sp" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/earphone_effect" android:layout_centerInParent="true" android:fontFamily="sans-serif-medium"/>
     </RelativeLayout>
     <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
-        <GridView android:id="@id/grid_effect" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="20.0dip" android:horizontalSpacing="10.0dip" android:verticalSpacing="10.0dip" android:numColumns="3" android:layout_weight="1.0" android:layout_marginHorizontal="20.0dip" />
+        <GridView android:id="@id/grid_effect" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="20.0dip" android:horizontalSpacing="10.0dip" android:verticalSpacing="10.0dip" android:numColumns="3" android:layout_weight="1.0" android:layout_marginHorizontal="20.0dip"/>
         <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
             <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="10.0dip" android:layout_marginHorizontal="20.0dip">
-                <TextView android:textSize="14.0sp" android:textColor="@color/nav_text_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/effect_equalize" android:fontFamily="sans-serif-medium" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/nav_text_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/effect_equalize" android:fontFamily="sans-serif-medium"/>
             </LinearLayout>
             <LinearLayout android:background="@drawable/item_device_bg" android:layout_width="fill_parent" android:layout_height="260.0dip" android:layout_marginBottom="20.0dip" android:layout_marginHorizontal="12.0dip">
                 <HorizontalScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingVertical="8.0dip">
-                    <net.bitdynamic.bitdynamicapp.component.EqLayout android:orientation="horizontal" android:id="@id/ll_eq_slider" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    <net.bitdynamic.bitdynamicapp.component.EqLayout android:orientation="horizontal" android:id="@id/ll_eq_slider" android:layout_width="fill_parent" android:layout_height="fill_parent"/>
                 </HorizontalScrollView>
             </LinearLayout>
         </LinearLayout>

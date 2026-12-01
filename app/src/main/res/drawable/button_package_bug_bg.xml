@@ -5,13 +5,13 @@
         <layer-list>
             <item>
                 <shape android:shape="rectangle">
-                    <corners android:radius="4.0dip" />
+                    <corners android:radius="14.0dip" />
                     <solid android:color="@color/primary_color" />
                 </shape>
             </item>
             <item>
                 <shape android:shape="rectangle">
-                    <corners android:radius="4.0dip" />
+                    <corners android:radius="14.0dip" />
                     <solid android:color="?android:colorControlHighlight" />
                 </shape>
             </item>
@@ -19,7 +19,7 @@
     </item>
     <item>
         <shape android:shape="rectangle">
-            <corners android:radius="4.0dip" />
+            <corners android:radius="14.0dip" />
             <solid android:color="@color/primary_color" />
         </shape>
     </item>
