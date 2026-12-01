@@ -1,35 +1,257 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:orientation="vertical" android:id="@id/main" android:background="@color/primary_background" android:layout_width="fill_parent" android:layout_height="fill_parent"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
-        <ImageView android:id="@id/iv_back" android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/ic_ui_back" android:layout_centerVertical="true" android:padding="14.0dip" />
-        <TextView android:textSize="17.0sp" android:textColor="@color/primary_text_color" android:gravity="center" android:id="@id/tv_top_title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/ai_translate" android:layout_weight="1.0" android:fontFamily="sans-serif-medium" />
-        <View android:layout_width="52.0dip" android:layout_height="52.0dip" />
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary_background"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_marginTop="4dp">
+
+        <ImageView
+            android:id="@id/iv_back"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:contentDescription="@string/ui_back"
+            android:padding="14dp"
+            android:src="@drawable/ic_ui_back" />
+
+        <TextView
+            android:id="@id/tv_top_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="@string/ai_translate"
+            android:textColor="@color/primary_text_color"
+            android:textSize="17sp" />
+
+        <View
+            android:layout_width="52dp"
+            android:layout_height="52dp" />
     </LinearLayout>
-    <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
-        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginHorizontal="20.0dip">
-            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_text_translation" android:background="?homeTranslateMenuBg" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
-                <ImageView android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/ic_ui_text" />
-                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="14.0dip">
-                    <TextView android:textSize="15.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_translation" android:maxLines="1" android:fontFamily="sans-serif-medium" />
-                    <TextView android:textSize="12.5sp" android:textColor="@color/text_color_hint" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/text_translation_desc" android:maxLines="2" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginBottom="8dp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.06"
+                android:text="@string/ui_tools"
+                android:textAllCaps="true"
+                android:textColor="@color/text_color_hint"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/login_edit_background"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@id/ll_text_translation"
+                    android:layout_width="match_parent"
+                    android:layout_height="82dp"
+                    android:background="@drawable/list_first_item_bg"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="16dp">
+
+                    <ImageView
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:src="@drawable/ic_ui_text" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:ellipsize="end"
+                            android:fontFamily="sans-serif-medium"
+                            android:maxLines="1"
+                            android:text="@string/text_translation"
+                            android:textColor="@color/primary_text_color"
+                            android:textSize="15sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:ellipsize="end"
+                            android:maxLines="2"
+                            android:text="@string/text_translation_desc"
+                            android:textColor="@color/text_color_hint"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="8dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_ui_chevron" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:layout_marginStart="74dp"
+                    android:background="@color/personal_divider" />
+
+                <LinearLayout
+                    android:id="@id/ll_offline_translation"
+                    android:layout_width="match_parent"
+                    android:layout_height="82dp"
+                    android:background="@drawable/list_item_bg"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="16dp">
+
+                    <ImageView
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:src="@drawable/ic_ui_download" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:ellipsize="end"
+                            android:fontFamily="sans-serif-medium"
+                            android:maxLines="1"
+                            android:text="@string/offline_translation"
+                            android:textColor="@color/primary_text_color"
+                            android:textSize="15sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:ellipsize="end"
+                            android:maxLines="2"
+                            android:text="@string/offline_translation_desc"
+                            android:textColor="@color/text_color_hint"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="8dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_ui_chevron" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="0.5dp"
+                    android:layout_marginStart="74dp"
+                    android:background="@color/personal_divider" />
+
+                <LinearLayout
+                    android:id="@id/ll_subtitle_translation"
+                    android:layout_width="match_parent"
+                    android:layout_height="82dp"
+                    android:background="@drawable/list_last_item_bg"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="16dp">
+
+                    <ImageView
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:src="@drawable/ic_ui_subtitle" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:ellipsize="end"
+                            android:fontFamily="sans-serif-medium"
+                            android:maxLines="1"
+                            android:text="@string/subtitle_translation"
+                            android:textColor="@color/primary_text_color"
+                            android:textSize="15sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:ellipsize="end"
+                            android:maxLines="2"
+                            android:text="@string/subtitle_translation_desc"
+                            android:textColor="@color/text_color_hint"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="8dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_ui_chevron" />
                 </LinearLayout>
             </LinearLayout>
-            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_offline_translation" android:background="?homeTranslateMenuBg" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
-                <ImageView android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/ic_ui_download" />
-                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="14.0dip">
-                    <TextView android:textSize="15.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/offline_translation" android:maxLines="1" android:fontFamily="sans-serif-medium" />
-                    <TextView android:textSize="12.5sp" android:textColor="@color/text_color_hint" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/offline_translation_desc" android:maxLines="2" />
-                </LinearLayout>
-            </LinearLayout>
-            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_subtitle_translation" android:background="?homeTranslateMenuBg" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
-                <ImageView android:layout_width="52.0dip" android:layout_height="52.0dip" android:src="@drawable/ic_ui_subtitle" />
-                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="14.0dip">
-                    <TextView android:textSize="15.0sp" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/subtitle_translation" android:maxLines="1" android:fontFamily="sans-serif-medium" />
-                    <TextView android:textSize="12.5sp" android:textColor="@color/text_color_hint" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/subtitle_translation_desc" android:maxLines="2" />
-                </LinearLayout>
-            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:layout_marginHorizontal="4dp"
+                android:lineSpacingExtra="4dp"
+                android:text="@string/ui_more_translate_note"
+                android:textColor="@color/text_color_hint"
+                android:textSize="12.5sp" />
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
-    <TextView android:textSize="14.0sp" android:textColor="@color/primary_color" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_clean_cache" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="@string/clean_offline_cache" android:fontFamily="sans-serif" android:paddingVertical="10.0dip" android:textFontWeight="500" />
+
+    <TextView
+        android:id="@id/tv_clean_cache"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:paddingVertical="10dp"
+        android:text="@string/clean_offline_cache"
+        android:textColor="@color/primary_color"
+        android:textFontWeight="500"
+        android:textSize="14sp"
+        android:visibility="gone" />
 </LinearLayout>

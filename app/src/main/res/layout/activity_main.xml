@@ -1,22 +1,22 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:background="?homeBackground" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
     <FrameLayout android:id="@id/fragment_container" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0"/>
-    <LinearLayout android:orientation="horizontal" android:background="@drawable/ui_bottom_bar" android:layout_width="fill_parent" android:layout_height="68.0dip" android:paddingVertical="6.0dip" android:paddingHorizontal="8.0dip">
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/ui_bottom_bar" android:layout_width="fill_parent" android:layout_height="62.0dip" android:paddingVertical="4.0dip" android:paddingHorizontal="14.0dip">
         <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_bottom_menu_home" android:background="?selectableItemBackgroundBorderless" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:minHeight="56.0dip">
-            <ImageView android:id="@id/icon_bottom_menu_home" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/home_checked" android:tint="@color/nav_text_checked"/>
-            <TextView android:textSize="10.0sp" android:textColor="@color/nav_text_checked" android:id="@id/tv_bottom_menu_home" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:text="@string/home" android:fontFamily="sans-serif-medium"/>
+            <ImageView android:id="@id/icon_bottom_menu_home" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/home_checked"/>
+            <TextView android:textSize="10.0sp" android:textColor="@color/nav_text_checked" android:id="@id/tv_bottom_menu_home" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="@string/home" android:fontFamily="sans-serif-medium"/>
         </LinearLayout>
         <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_bottom_menu_ai" android:background="?selectableItemBackgroundBorderless" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:minHeight="56.0dip">
-            <ImageView android:id="@id/icon_bottom_menu_ai" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/menu_ai" android:tint="@color/nav_text_normal"/>
-            <TextView android:textSize="10.0sp" android:textColor="@color/nav_text_normal" android:id="@id/tv_bottom_menu_ai" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:text="@string/ai" android:fontFamily="sans-serif-medium"/>
+            <ImageView android:id="@id/icon_bottom_menu_ai" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/menu_ai"/>
+            <TextView android:textSize="10.0sp" android:textColor="@color/nav_text_normal" android:id="@id/tv_bottom_menu_ai" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="@string/ai" android:fontFamily="sans-serif-medium"/>
         </LinearLayout>
         <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_bottom_menu_sleep" android:background="?selectableItemBackgroundBorderless" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:minHeight="56.0dip">
-            <ImageView android:id="@id/icon_bottom_menu_sleep" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@drawable/menu_sleep" android:tint="@color/nav_text_normal"/>
-            <TextView android:textSize="10.0sp" android:textColor="@color/nav_text_normal" android:id="@id/tv_bottom_menu_sleep" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:text="@string/sleep" android:fontFamily="sans-serif-medium"/>
+            <ImageView android:id="@id/icon_bottom_menu_sleep" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/menu_sleep"/>
+            <TextView android:textSize="10.0sp" android:textColor="@color/nav_text_normal" android:id="@id/tv_bottom_menu_sleep" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="@string/sleep" android:fontFamily="sans-serif-medium"/>
         </LinearLayout>
         <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_bottom_menu_personal" android:background="?selectableItemBackgroundBorderless" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:minHeight="56.0dip">
-            <ImageView android:id="@id/icon_bottom_menu_personal" android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/menu_personal" android:tint="@color/nav_text_normal"/>
-            <TextView android:textSize="10.0sp" android:textColor="@color/nav_text_normal" android:id="@id/tv_bottom_menu_personal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:text="@string/me" android:fontFamily="sans-serif-medium"/>
+            <ImageView android:id="@id/icon_bottom_menu_personal" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/menu_personal"/>
+            <TextView android:textSize="10.0sp" android:textColor="@color/nav_text_normal" android:id="@id/tv_bottom_menu_personal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="@string/me" android:fontFamily="sans-serif-medium"/>
         </LinearLayout>
     </LinearLayout>
 </LinearLayout>

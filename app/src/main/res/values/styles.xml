@@ -156,9 +156,11 @@
     <style name="Base.Theme.AppCompat.Dialog" parent="@style/Base.V21.Theme.AppCompat.Dialog" />
     <style name="Base.Theme.AppCompat.Light" parent="@style/Base.V28.Theme.AppCompat.Light" />
     <style name="Base.Theme.BitDynamicApp" parent="@style/Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/primary_background</item>
         <item name="android:windowTranslucentStatus">false</item>
-        <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@color/primary_background</item>
+        <item name="android:navigationBarColor">@color/primary_background</item>
+        <item name="android:windowLightStatusBar">true</item>
         <item name="aiChatVoiceInputBg">@color/primary_color</item>
         <item name="colorControlActivated">@color/primary_color</item>
         <item name="colorPrimary">@color/primary_color</item>
@@ -2627,6 +2629,12 @@
     <style name="Theme.AppCompat.Empty" parent="" />
     <style name="Theme.AppCompat.Light" parent="@style/Base.Theme.AppCompat.Light" />
     <style name="Theme.BitDynamicApp" parent="@style/Base.Theme.BitDynamicApp" />
+    <style name="Theme.DarkCamera" parent="@style/Theme.BitDynamicApp">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
     <style name="Theme.Material3.Dark" parent="@style/Base.Theme.Material3.Dark" />
     <style name="Theme.Material3.Dark.NoActionBar" parent="@style/Theme.Material3.Dark">
         <item name="windowActionBar">false</item>

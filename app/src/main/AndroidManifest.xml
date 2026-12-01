@@ -186,6 +186,7 @@
         <activity
             android:name="net.bitdynamic.bitdynamicapp.view.VideoTranslationActivity"
             android:exported="false"
+            android:theme="@style/Theme.DarkCamera"
             android:screenOrientation="portrait"/>
         <activity
             android:name="net.bitdynamic.bitdynamicapp.view.AvatarSelectActivity"
@@ -220,6 +221,7 @@
         <activity
             android:name="net.bitdynamic.bitdynamicapp.view.PhotoTranslationActivity"
             android:exported="false"
+            android:theme="@style/Theme.DarkCamera"
             android:screenOrientation="portrait"/>
         <activity
             android:name="net.bitdynamic.bitdynamicapp.view.FaqActivity"

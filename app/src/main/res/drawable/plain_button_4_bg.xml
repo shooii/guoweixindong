@@ -7,14 +7,14 @@
                 <shape android:shape="rectangle">
                     <stroke android:width="0.5dip" android:color="@color/primary_color" />
                     <solid android:color="@android:color/transparent" />
-                    <corners android:radius="4.0dip" />
+                    <corners android:radius="14.0dip" />
                 </shape>
             </item>
             <item>
                 <shape android:shape="rectangle">
                     <stroke android:width="0.5dip" android:color="@color/primary_color" />
                     <solid android:color="?android:colorControlHighlight" />
-                    <corners android:radius="4.0dip" />
+                    <corners android:radius="14.0dip" />
                 </shape>
             </item>
         </layer-list>
@@ -23,7 +23,7 @@
         <shape android:shape="rectangle">
             <stroke android:width="0.5dip" android:color="@color/primary_color" />
             <solid android:color="@android:color/transparent" />
-            <corners android:radius="4.0dip" />
+            <corners android:radius="14.0dip" />
         </shape>
     </item>
 </selector>
