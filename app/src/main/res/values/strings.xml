@@ -503,4 +503,7 @@ GuoWeiXinDong Service Team."</string>
     <string name="zxing_button_ok">OK</string>
     <string name="zxing_msg_camera_framework_bug">Sorry, the Android camera encountered a problem. You may need to restart the device.</string>
     <string name="zxing_msg_default_status">Place a barcode inside the viewfinder rectangle to scan it.</string>
+    <string name="ui_login_title">Sign in to translate</string>
+    <string name="ui_login_subtitle">One account for your earbuds, translations and meetings.</string>
+    <string name="ui_splash_tagline">TRANSLATION EARBUDS</string>
 </resources>
