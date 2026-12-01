@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+[[ -f "settings.gradle" ]] || {
+  echo "Missing Android settings.gradle" >&2
+  exit 1
+}
+
+[[ -f "app/build.gradle" ]] || {
+  echo "Missing Android app/build.gradle" >&2
+  exit 1
+}
+
+[[ -d "app/src/main/res" ]] || {
+  echo "Missing Android resources at app/src/main/res" >&2
+  exit 1
+}
+
+exit 0

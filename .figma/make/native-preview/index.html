@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Native Android workspace</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: system-ui, sans-serif;
+      }
+
+      body {
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        place-items: center;
+        background: #faf8f4;
+        color: #242329;
+      }
+
+      main {
+        width: min(36rem, calc(100% - 3rem));
+        padding: 2rem;
+        border: 1px solid #e5e0e8;
+        border-radius: 1rem;
+        background: #fffefc;
+      }
+
+      h1 {
+        margin-top: 0;
+        color: #4f46b8;
+        font-size: 1.5rem;
+      }
+
+      code {
+        overflow-wrap: anywhere;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #141319;
+          color: #f7f3fa;
+        }
+
+        main {
+          border-color: #3b3745;
+          background: #1f1d26;
+        }
+
+        h1 {
+          color: #b8adff;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Native Android workspace</h1>
+      <p>
+        This project runs as an Android APK and cannot be rendered in Figma
+        Make’s browser preview.
+      </p>
+      <p>
+        Production UI resources remain available in
+        <code>app/src/main/res</code>.
+      </p>
+    </main>
+  </body>
+</html>
