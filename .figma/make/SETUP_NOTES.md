@@ -12,14 +12,19 @@ the app UI** used for design review.
 python3 -m http.server "$PORT" --bind 0.0.0.0 --directory .figma/make/native-preview
 ```
 
-The mirror is a static, dependency-free page:
+The mirror is a dependency-free, interactive prototype:
 
-- `index.html` — shell, icon sprite and 12 app screens
-- `styles.css` — design tokens + components
-- `app.js` — screen switching, studio theme, per-screen spec notes
+- `index.html` — studio shell and the complete SVG icon sprite
+- `screens.js` — 65 product screens covering every app-owned Activity and the main Fragment flows
+- `styles.css` — design tokens, phone layout, product components, bottom sheets and motion
+- `app.js` — grouped directory, search, hash routing, back history, language sheets, translation/download/recording states and toasts
 
-Screens: splash, sign in, home, AI assistant, me, face to face, text, photo,
-recordings, devices empty state, scanning, settings.
+Coverage includes onboarding, the four main tabs, every translation mode,
+devices and pairing, touch/EQ settings, recordings and find-my-earbuds, the AI
+assistant and meeting flow, settings/profile/messages, FAQ/support/warranty,
+server diagnostics, speech models and legal pages. The studio directory can
+filter all screens and the phone preview supports click-through flows,
+language selection, translation, download progress and left/right browsing.
 
 ## Source of truth
 
